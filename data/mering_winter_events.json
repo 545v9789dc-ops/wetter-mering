@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-11-30T13:48:41.368874+00:00",
+  "source_retrieved_at_utc": "2026-11-30T14:31:38.817581+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -38,13 +38,20 @@
       "weather_codes": [
         51
       ],
-      "fallback_fields": [],
+      "fallback_fields": [
+        "precipitation",
+        "snowfall",
+        "temperature_2m",
+        "weather_code",
+        "wet_bulb_temperature_2m",
+        "wind_gusts_10m"
+      ],
       "date": "2026-12-04",
       "supporting_models": [
         "UKMO"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-11-30T00:00:00Z",
+      "model_run_utc": "2026-11-30T06:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
     },
