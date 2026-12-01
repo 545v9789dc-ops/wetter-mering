@@ -1,98 +1,27 @@
 {
-  "source_retrieved_at_utc": "2026-12-01T03:58:06.614297+00:00",
+  "source_retrieved_at_utc": "2026-12-01T07:48:18.193610+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
-      "date": "2026-12-06",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "IFS",
-        "UKMO"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS",
-        "UKMO"
-      ],
-      "supporting_model_count": 2,
-      "available_model_count": 3,
-      "agreement_fraction": 0.667,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-09",
       "kind": "ice_day",
       "description": "Daily maximum below 0 C",
       "supporting_models": [
         "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
         "GFS"
       ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
       "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-10",
       "kind": "ice_day",
       "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "heavy_precipitation",
-      "description": "At least 10 mm daily precipitation",
       "supporting_models": [
         "GFS"
       ],
@@ -107,8 +36,8 @@
     },
     {
       "date": "2026-12-15",
-      "kind": "snowfall",
-      "description": "At least 2 cm forecast snowfall",
+      "kind": "heavy_precipitation",
+      "description": "At least 10 mm daily precipitation",
       "supporting_models": [
         "GFS"
       ],
