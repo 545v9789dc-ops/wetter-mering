@@ -1,7 +1,30 @@
 {
-  "source_retrieved_at_utc": "2026-12-02T11:52:59.383939+00:00",
+  "source_retrieved_at_utc": "2026-12-02T14:30:42.964300+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
+    {
+      "kind": "explicit_freezing_precipitation",
+      "start_utc": "2026-12-03T06:00:00+00:00",
+      "end_utc": "2026-12-03T10:00:00+00:00",
+      "first_valid_time_utc": "2026-12-03T07:00:00+00:00",
+      "temperature_at_first_valid_time_c": -1.6,
+      "temperature_at_interval_start_c": -1.5,
+      "precipitation_mm": 0.0,
+      "valid_precipitation_hours": 4,
+      "interval_count": 4,
+      "weather_codes": [
+        56
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-03",
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-02T12:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
     {
       "date": "2026-12-04",
       "kind": "ice_day",
