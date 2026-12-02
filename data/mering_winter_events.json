@@ -1,17 +1,40 @@
 {
-  "source_retrieved_at_utc": "2026-12-02T14:30:42.964300+00:00",
+  "source_retrieved_at_utc": "2026-12-02T19:13:58.919757+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
       "kind": "explicit_freezing_precipitation",
-      "start_utc": "2026-12-03T06:00:00+00:00",
-      "end_utc": "2026-12-03T10:00:00+00:00",
-      "first_valid_time_utc": "2026-12-03T07:00:00+00:00",
-      "temperature_at_first_valid_time_c": -1.6,
-      "temperature_at_interval_start_c": -1.5,
+      "start_utc": "2026-12-02T21:00:00+00:00",
+      "end_utc": "2026-12-02T23:00:00+00:00",
+      "first_valid_time_utc": "2026-12-02T22:00:00+00:00",
+      "temperature_at_first_valid_time_c": -0.6,
+      "temperature_at_interval_start_c": -0.6,
       "precipitation_mm": 0.0,
-      "valid_precipitation_hours": 4,
-      "interval_count": 4,
+      "valid_precipitation_hours": 2,
+      "interval_count": 2,
+      "weather_codes": [
+        56
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-02",
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-02T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
+    {
+      "kind": "explicit_freezing_precipitation",
+      "start_utc": "2026-12-03T01:00:00+00:00",
+      "end_utc": "2026-12-03T03:00:00+00:00",
+      "first_valid_time_utc": "2026-12-03T02:00:00+00:00",
+      "temperature_at_first_valid_time_c": -1.1,
+      "temperature_at_interval_start_c": -0.9,
+      "precipitation_mm": 0.0,
+      "valid_precipitation_hours": 2,
+      "interval_count": 2,
       "weather_codes": [
         56
       ],
@@ -21,7 +44,76 @@
         "ICON-D2"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-02T12:00:00Z",
+      "model_run_utc": "2026-12-02T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
+    {
+      "kind": "explicit_freezing_precipitation",
+      "start_utc": "2026-12-03T04:00:00+00:00",
+      "end_utc": "2026-12-03T05:00:00+00:00",
+      "first_valid_time_utc": "2026-12-03T05:00:00+00:00",
+      "temperature_at_first_valid_time_c": -1.7,
+      "temperature_at_interval_start_c": -1.5,
+      "precipitation_mm": 0.0,
+      "valid_precipitation_hours": 1,
+      "interval_count": 1,
+      "weather_codes": [
+        56
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-03",
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-02T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
+    {
+      "kind": "explicit_freezing_precipitation",
+      "start_utc": "2026-12-03T09:00:00+00:00",
+      "end_utc": "2026-12-03T11:00:00+00:00",
+      "first_valid_time_utc": "2026-12-03T10:00:00+00:00",
+      "temperature_at_first_valid_time_c": -1.1,
+      "temperature_at_interval_start_c": -1.5,
+      "precipitation_mm": 0.0,
+      "valid_precipitation_hours": 2,
+      "interval_count": 2,
+      "weather_codes": [
+        56
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-03",
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-02T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
+    {
+      "kind": "explicit_freezing_precipitation",
+      "start_utc": "2026-12-03T15:00:00+00:00",
+      "end_utc": "2026-12-03T20:00:00+00:00",
+      "first_valid_time_utc": "2026-12-03T16:00:00+00:00",
+      "temperature_at_first_valid_time_c": -0.1,
+      "temperature_at_interval_start_c": 0.3,
+      "precipitation_mm": 0.0,
+      "valid_precipitation_hours": 5,
+      "interval_count": 5,
+      "weather_codes": [
+        56
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-03",
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-02T18:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
     },
@@ -35,31 +127,11 @@
       "available_models": [
         "GFS",
         "ICON-EU",
-        "IFS",
-        "UKMO"
+        "IFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 4,
-      "agreement_fraction": 0.25,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "UKMO"
-      ],
-      "available_models": [
-        "GFS",
-        "ICON-EU",
-        "IFS",
-        "UKMO"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 4,
-      "agreement_fraction": 0.25,
+      "available_model_count": 3,
+      "agreement_fraction": 0.333,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -73,45 +145,7 @@
       "available_models": [
         "GFS",
         "ICON-EU",
-        "IFS",
-        "UKMO"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 4,
-      "agreement_fraction": 0.25,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-07",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "IFS",
-        "UKMO"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS",
-        "UKMO"
-      ],
-      "supporting_model_count": 2,
-      "available_model_count": 3,
-      "agreement_fraction": 0.667,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "UKMO"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS",
-        "UKMO"
+        "IFS"
       ],
       "supporting_model_count": 1,
       "available_model_count": 3,
@@ -120,26 +154,9 @@
       "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
-      "date": "2026-12-10",
-      "kind": "snow_cover",
-      "description": "At least 2 cm forecast snow cover",
-      "supporting_models": [
-        "IFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "snow_cover",
-      "description": "At least 2 cm forecast snow cover",
+      "date": "2026-12-07",
+      "kind": "ice_day",
+      "description": "Daily maximum below 0 C",
       "supporting_models": [
         "IFS"
       ],
@@ -155,52 +172,17 @@
     },
     {
       "date": "2026-12-12",
-      "kind": "snow_cover",
-      "description": "At least 2 cm forecast snow cover",
-      "supporting_models": [
-        "IFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-13",
       "kind": "ice_day",
       "description": "Daily maximum below 0 C",
       "supporting_models": [
         "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "snow_cover",
-      "description": "At least 2 cm forecast snow cover",
-      "supporting_models": [
-        "IFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     }
