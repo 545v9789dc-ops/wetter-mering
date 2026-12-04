@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-04T09:37:47.188582+00:00",
+  "source_retrieved_at_utc": "2026-12-04T10:15:23.864448+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -152,22 +152,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-04T00:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "ecmwf_ifs025",
-            "source_run_utc": "2026-12-03T18:00:00Z",
-            "source_age_hours": 15.63,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
