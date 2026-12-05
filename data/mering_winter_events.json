@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-05T21:21:00.067731+00:00",
+  "source_retrieved_at_utc": "2026-12-05T23:18:48.054757+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -30,7 +30,6 @@
       "kind": "ice_day",
       "description": "Daily maximum below 0 C",
       "supporting_models": [
-        "ICON-EU",
         "UKMO"
       ],
       "available_models": [
@@ -39,9 +38,9 @@
         "IFS",
         "UKMO"
       ],
-      "supporting_model_count": 2,
+      "supporting_model_count": 1,
       "available_model_count": 4,
-      "agreement_fraction": 0.5,
+      "agreement_fraction": 0.25,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -175,6 +174,39 @@
       "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
+      "value": 3.84,
+      "start_utc": "2026-12-09T03:00:00+00:00",
+      "end_utc": "2026-12-09T09:00:00+00:00",
+      "complete_windows": 110,
+      "date": "2026-12-09",
+      "kind": "rolling_snowfall_cm",
+      "window_hours": 6,
+      "screen_threshold": 3,
+      "supporting_models": [
+        "ICON-EU"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-05T18:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "icon_eu",
+            "source_run_utc": "2026-12-05T12:00:00Z",
+            "source_age_hours": 11.31,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
       "kind": "near_freezing_liquid_precipitation",
       "start_utc": "2026-12-09T10:00:00+00:00",
       "end_utc": "2026-12-09T17:00:00+00:00",
@@ -234,6 +266,39 @@
       "model_run_utc": "2026-12-05T12:00:00Z",
       "evidence_type": "rolling_screen",
       "fallback_metadata": null,
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "value": 68.8,
+      "start_utc": "2026-12-10T15:00:00+00:00",
+      "end_utc": "2026-12-10T16:00:00+00:00",
+      "complete_windows": 115,
+      "date": "2026-12-10",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "ICON-EU"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-05T18:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "icon_eu",
+            "source_run_utc": "2026-12-05T12:00:00Z",
+            "source_age_hours": 11.31,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
