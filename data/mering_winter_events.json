@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-06T09:37:56.006359+00:00",
+  "source_retrieved_at_utc": "2026-12-06T10:20:08.786474+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -112,7 +112,7 @@
       "value": 4.13,
       "start_utc": "2026-12-09T05:00:00+00:00",
       "end_utc": "2026-12-09T11:00:00+00:00",
-      "complete_windows": 112,
+      "complete_windows": 111,
       "date": "2026-12-09",
       "kind": "rolling_snowfall_cm",
       "window_hours": 6,
@@ -123,22 +123,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-06T06:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-06T00:00:00Z",
-            "source_age_hours": 9.63,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
@@ -211,7 +196,7 @@
       "value": 63.4,
       "start_utc": "2026-12-10T18:00:00+00:00",
       "end_utc": "2026-12-10T19:00:00+00:00",
-      "complete_windows": 117,
+      "complete_windows": 116,
       "date": "2026-12-10",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -222,22 +207,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-06T06:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-06T00:00:00Z",
-            "source_age_hours": 9.63,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
