@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-08T20:31:22.266055+00:00",
+  "source_retrieved_at_utc": "2026-12-09T00:10:21.235987+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -9,7 +9,6 @@
       "supporting_models": [
         "GFS",
         "ICON-D2",
-        "ICON-EU",
         "IFS"
       ],
       "available_models": [
@@ -18,9 +17,9 @@
         "ICON-EU",
         "IFS"
       ],
-      "supporting_model_count": 4,
+      "supporting_model_count": 3,
       "available_model_count": 4,
-      "agreement_fraction": 1.0,
+      "agreement_fraction": 0.75,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -118,47 +117,6 @@
       "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
-      "value": 3.01,
-      "start_utc": "2026-12-09T10:00:00+00:00",
-      "end_utc": "2026-12-09T16:00:00+00:00",
-      "complete_windows": 107,
-      "date": "2026-12-09",
-      "kind": "rolling_snowfall_cm",
-      "window_hours": 6,
-      "screen_threshold": 3,
-      "supporting_models": [
-        "ICON-EU"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-08T12:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-09T13:00:00+00:00",
-      "end_utc": "2026-12-09T17:00:00+00:00",
-      "first_valid_time_utc": "2026-12-09T14:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.6,
-      "temperature_at_interval_start_c": 0.5,
-      "precipitation_mm": 2.5,
-      "valid_precipitation_hours": 4,
-      "interval_count": 4,
-      "weather_codes": [
-        61
-      ],
-      "fallback_fields": [],
-      "date": "2026-12-09",
-      "supporting_models": [
-        "ICON-D2"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-08T18:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
       "kind": "near_freezing_liquid_precipitation",
       "start_utc": "2026-12-09T13:00:00+00:00",
       "end_utc": "2026-12-09T17:00:00+00:00",
@@ -205,9 +163,75 @@
     },
     {
       "value": 64.4,
-      "start_utc": "2026-12-10T17:00:00+00:00",
-      "end_utc": "2026-12-10T18:00:00+00:00",
-      "complete_windows": 112,
+      "start_utc": "2026-12-10T20:00:00+00:00",
+      "end_utc": "2026-12-10T21:00:00+00:00",
+      "complete_windows": 45,
+      "date": "2026-12-10",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "AROME"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-08T18:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "meteofrance_arome_france",
+            "source_run_utc": "2026-12-08T15:00:00Z",
+            "source_age_hours": 9.17,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "value": 62.6,
+      "start_utc": "2026-12-10T20:00:00+00:00",
+      "end_utc": "2026-12-10T21:00:00+00:00",
+      "complete_windows": 45,
+      "date": "2026-12-10",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-08T21:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "icon_d2",
+            "source_run_utc": "2026-12-08T18:00:00Z",
+            "source_age_hours": 6.17,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "value": 68.4,
+      "start_utc": "2026-12-10T20:00:00+00:00",
+      "end_utc": "2026-12-10T21:00:00+00:00",
+      "complete_windows": 114,
       "date": "2026-12-10",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -216,10 +240,44 @@
         "ICON-EU"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-08T12:00:00Z",
+      "model_run_utc": "2026-12-08T18:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "icon_eu",
+            "source_run_utc": "2026-12-08T12:00:00Z",
+            "source_age_hours": 12.17,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
       "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "heavy_precipitation",
+      "description": "At least 10 mm daily precipitation",
+      "supporting_models": [
+        "ICON-EU"
+      ],
+      "available_models": [
+        "GFS",
+        "ICON-EU",
+        "IFS",
+        "UKMO"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 4,
+      "agreement_fraction": 0.25,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
       "date": "2026-12-11",
@@ -383,7 +441,7 @@
       "value": 3.59,
       "start_utc": "2026-12-13T05:00:00+00:00",
       "end_utc": "2026-12-13T11:00:00+00:00",
-      "complete_windows": 154,
+      "complete_windows": 150,
       "date": "2026-12-13",
       "kind": "rolling_snowfall_cm",
       "window_hours": 6,
@@ -393,62 +451,6 @@
       ],
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-08T12:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "ukmo_global_deterministic_10km",
-            "source_run_utc": "2026-12-08T06:00:00Z",
-            "source_age_hours": 14.52,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-13T06:00:00+00:00",
-      "end_utc": "2026-12-13T07:00:00+00:00",
-      "first_valid_time_utc": "2026-12-13T07:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.7,
-      "temperature_at_interval_start_c": 0.4,
-      "precipitation_mm": 0.03,
-      "valid_precipitation_hours": 1,
-      "interval_count": 1,
-      "weather_codes": [
-        61
-      ],
-      "fallback_fields": [],
-      "date": "2026-12-13",
-      "supporting_models": [
-        "ICON-EU"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-08T12:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "value": 42.84,
-      "start_utc": "2026-12-13T09:00:00+00:00",
-      "end_utc": "2026-12-15T09:00:00+00:00",
-      "complete_windows": 121,
-      "date": "2026-12-13",
-      "kind": "rolling_precipitation_mm",
-      "window_hours": 48,
-      "screen_threshold": 40,
-      "supporting_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-08T06:00:00Z",
       "evidence_type": "rolling_screen",
       "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
@@ -522,6 +524,24 @@
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
       "screen_threshold": 60,
+      "supporting_models": [
+        "GFS"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-08T06:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": null,
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "value": 43.08,
+      "start_utc": "2026-12-14T00:00:00+00:00",
+      "end_utc": "2026-12-16T00:00:00+00:00",
+      "complete_windows": 121,
+      "date": "2026-12-14",
+      "kind": "rolling_precipitation_mm",
+      "window_hours": 48,
+      "screen_threshold": 40,
       "supporting_models": [
         "GFS"
       ],
