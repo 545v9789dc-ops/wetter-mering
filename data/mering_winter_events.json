@@ -1,17 +1,17 @@
 {
-  "source_retrieved_at_utc": "2026-12-09T15:00:56.111926+00:00",
+  "source_retrieved_at_utc": "2026-12-09T16:52:26.381052+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
       "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-09T15:00:00+00:00",
+      "start_utc": "2026-12-09T16:00:00+00:00",
       "end_utc": "2026-12-09T17:00:00+00:00",
-      "first_valid_time_utc": "2026-12-09T16:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.9,
-      "temperature_at_interval_start_c": 0.6,
-      "precipitation_mm": 0.3,
-      "valid_precipitation_hours": 2,
-      "interval_count": 2,
+      "first_valid_time_utc": "2026-12-09T17:00:00+00:00",
+      "temperature_at_first_valid_time_c": 1.0,
+      "temperature_at_interval_start_c": 0.9,
+      "precipitation_mm": 0.2,
+      "valid_precipitation_hours": 1,
+      "interval_count": 1,
       "weather_codes": [
         51
       ],
@@ -24,47 +24,6 @@
       "model_run_utc": "2026-12-09T06:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-09T15:00:00+00:00",
-      "end_utc": "2026-12-09T16:00:00+00:00",
-      "first_valid_time_utc": "2026-12-09T16:00:00+00:00",
-      "temperature_at_first_valid_time_c": 1.0,
-      "temperature_at_interval_start_c": 0.9,
-      "precipitation_mm": 0.5,
-      "valid_precipitation_hours": 1,
-      "interval_count": 1,
-      "weather_codes": [
-        53
-      ],
-      "fallback_fields": [],
-      "date": "2026-12-09",
-      "supporting_models": [
-        "UKMO"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-09T06:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "value": 40.5,
-      "start_utc": "2026-12-09T15:00:00+00:00",
-      "end_utc": "2026-12-11T15:00:00+00:00",
-      "complete_windows": 121,
-      "date": "2026-12-09",
-      "kind": "rolling_precipitation_mm",
-      "window_hours": 48,
-      "screen_threshold": 40,
-      "supporting_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-09T06:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
-      "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
       "kind": "near_freezing_liquid_precipitation",
@@ -90,10 +49,29 @@
       "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
+      "value": 40.4,
+      "start_utc": "2026-12-09T16:00:00+00:00",
+      "end_utc": "2026-12-11T16:00:00+00:00",
+      "complete_windows": 121,
+      "date": "2026-12-09",
+      "kind": "rolling_precipitation_mm",
+      "window_hours": 48,
+      "screen_threshold": 40,
+      "supporting_models": [
+        "GFS"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-09T06:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": null,
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
       "date": "2026-12-10",
       "kind": "heavy_precipitation",
       "description": "At least 10 mm daily precipitation",
       "supporting_models": [
+        "AROME",
         "GFS",
         "ICON-D2",
         "ICON-EU",
@@ -108,9 +86,9 @@
         "IFS",
         "UKMO"
       ],
-      "supporting_model_count": 5,
+      "supporting_model_count": 6,
       "available_model_count": 6,
-      "agreement_fraction": 0.833,
+      "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -154,7 +132,7 @@
       "value": 62.3,
       "start_utc": "2026-12-10T18:00:00+00:00",
       "end_utc": "2026-12-10T19:00:00+00:00",
-      "complete_windows": 45,
+      "complete_windows": 44,
       "date": "2026-12-10",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -172,7 +150,7 @@
       "value": 60.8,
       "start_utc": "2026-12-10T19:00:00+00:00",
       "end_utc": "2026-12-10T20:00:00+00:00",
-      "complete_windows": 83,
+      "complete_windows": 82,
       "date": "2026-12-10",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -205,10 +183,10 @@
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
-      "value": 63.4,
+      "value": 64.8,
       "start_utc": "2026-12-10T21:00:00+00:00",
       "end_utc": "2026-12-10T22:00:00+00:00",
-      "complete_windows": 45,
+      "complete_windows": 47,
       "date": "2026-12-10",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -217,16 +195,31 @@
         "AROME"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-09T09:00:00Z",
+      "model_run_utc": "2026-12-09T12:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "meteofrance_arome_france",
+            "source_run_utc": "2026-12-09T09:00:00Z",
+            "source_age_hours": 7.87,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
       "value": 69.1,
       "start_utc": "2026-12-10T22:00:00+00:00",
       "end_utc": "2026-12-10T23:00:00+00:00",
-      "complete_windows": 111,
+      "complete_windows": 110,
       "date": "2026-12-10",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -250,12 +243,11 @@
       "available_models": [
         "GFS",
         "ICON-EU",
-        "IFS",
-        "UKMO"
+        "IFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 4,
-      "agreement_fraction": 0.25,
+      "available_model_count": 3,
+      "agreement_fraction": 0.333,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -287,74 +279,13 @@
       "available_models": [
         "GFS",
         "ICON-EU",
-        "IFS",
-        "UKMO"
+        "IFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 4,
-      "agreement_fraction": 0.25,
+      "available_model_count": 3,
+      "agreement_fraction": 0.333,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-12T04:00:00+00:00",
-      "end_utc": "2026-12-12T08:00:00+00:00",
-      "first_valid_time_utc": "2026-12-12T05:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.9,
-      "temperature_at_interval_start_c": 1.1,
-      "precipitation_mm": 0.4,
-      "valid_precipitation_hours": 4,
-      "interval_count": 4,
-      "weather_codes": [
-        51
-      ],
-      "fallback_fields": [
-        "precipitation",
-        "snowfall",
-        "temperature_2m",
-        "weather_code",
-        "wet_bulb_temperature_2m",
-        "wind_gusts_10m"
-      ],
-      "date": "2026-12-12",
-      "supporting_models": [
-        "UKMO"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-09T06:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-13T06:00:00+00:00",
-      "end_utc": "2026-12-13T07:00:00+00:00",
-      "first_valid_time_utc": "2026-12-13T07:00:00+00:00",
-      "temperature_at_first_valid_time_c": 1.0,
-      "temperature_at_interval_start_c": 0.4,
-      "precipitation_mm": 0.8,
-      "valid_precipitation_hours": 1,
-      "interval_count": 1,
-      "weather_codes": [
-        53
-      ],
-      "fallback_fields": [
-        "precipitation",
-        "snowfall",
-        "temperature_2m",
-        "weather_code",
-        "wet_bulb_temperature_2m",
-        "wind_gusts_10m"
-      ],
-      "date": "2026-12-13",
-      "supporting_models": [
-        "UKMO"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-09T06:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
       "date": "2026-12-14",
@@ -365,12 +296,11 @@
       ],
       "available_models": [
         "GFS",
-        "IFS",
-        "UKMO"
+        "IFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 3,
-      "agreement_fraction": 0.333,
+      "available_model_count": 2,
+      "agreement_fraction": 0.5,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
