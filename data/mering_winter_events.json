@@ -1,7 +1,60 @@
 {
-  "source_retrieved_at_utc": "2026-12-13T23:52:02.948081+00:00",
+  "source_retrieved_at_utc": "2026-12-14T04:27:52.168351+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
+    {
+      "kind": "near_freezing_liquid_precipitation",
+      "start_utc": "2026-12-18T04:00:00+00:00",
+      "end_utc": "2026-12-18T06:00:00+00:00",
+      "first_valid_time_utc": "2026-12-18T05:00:00+00:00",
+      "temperature_at_first_valid_time_c": 0.7,
+      "temperature_at_interval_start_c": 1.5,
+      "precipitation_mm": 0.14,
+      "valid_precipitation_hours": 2,
+      "interval_count": 2,
+      "weather_codes": [
+        51
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-18",
+      "supporting_models": [
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-13T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
+    {
+      "kind": "near_freezing_liquid_precipitation",
+      "start_utc": "2026-12-21T00:00:00+00:00",
+      "end_utc": "2026-12-21T04:00:00+00:00",
+      "first_valid_time_utc": "2026-12-21T01:00:00+00:00",
+      "temperature_at_first_valid_time_c": -1.2,
+      "temperature_at_interval_start_c": -1.4,
+      "precipitation_mm": 0.48,
+      "valid_precipitation_hours": 4,
+      "interval_count": 4,
+      "weather_codes": [
+        51
+      ],
+      "fallback_fields": [
+        "precipitation",
+        "snowfall",
+        "temperature_2m",
+        "weather_code",
+        "wet_bulb_temperature_2m",
+        "wind_gusts_10m"
+      ],
+      "date": "2026-12-21",
+      "supporting_models": [
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-13T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
     {
       "date": "2026-12-24",
       "kind": "snow_cover",
