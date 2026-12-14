@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-14T04:27:52.168351+00:00",
+  "source_retrieved_at_utc": "2026-12-14T07:05:35.940171+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -26,49 +26,50 @@
       "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-21T00:00:00+00:00",
-      "end_utc": "2026-12-21T04:00:00+00:00",
-      "first_valid_time_utc": "2026-12-21T01:00:00+00:00",
-      "temperature_at_first_valid_time_c": -1.2,
-      "temperature_at_interval_start_c": -1.4,
-      "precipitation_mm": 0.48,
-      "valid_precipitation_hours": 4,
-      "interval_count": 4,
-      "weather_codes": [
-        51
-      ],
-      "fallback_fields": [
-        "precipitation",
-        "snowfall",
-        "temperature_2m",
-        "weather_code",
-        "wet_bulb_temperature_2m",
-        "wind_gusts_10m"
-      ],
-      "date": "2026-12-21",
+      "date": "2026-12-23",
+      "kind": "snow_cover",
+      "description": "At least 2 cm forecast snow cover",
       "supporting_models": [
-        "IFS"
+        "GFS"
+      ],
+      "available_models": [
+        "GFS"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-13T18:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "snowfall",
+      "description": "At least 2 cm forecast snowfall",
+      "supporting_models": [
+        "GFS"
+      ],
+      "available_models": [
+        "GFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
       "date": "2026-12-24",
       "kind": "snow_cover",
       "description": "At least 2 cm forecast snow cover",
       "supporting_models": [
-        "IFS"
+        "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -77,15 +78,14 @@
       "kind": "snowfall",
       "description": "At least 2 cm forecast snowfall",
       "supporting_models": [
-        "IFS"
+        "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -94,85 +94,46 @@
       "kind": "snow_cover",
       "description": "At least 2 cm forecast snow cover",
       "supporting_models": [
-        "IFS"
+        "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "snowfall",
-      "description": "At least 2 cm forecast snowfall",
-      "supporting_models": [
-        "GFS",
-        "IFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 2,
-      "available_model_count": 2,
+      "available_model_count": 1,
       "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
       "date": "2026-12-26",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "IFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "snow_cover",
-      "description": "At least 2 cm forecast snow cover",
-      "supporting_models": [
-        "GFS",
-        "IFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 2,
-      "available_model_count": 2,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-27",
       "kind": "ice_day",
       "description": "Daily maximum below 0 C",
       "supporting_models": [
         "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
       "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "snow_cover",
+      "description": "At least 2 cm forecast snow cover",
+      "supporting_models": [
+        "GFS"
+      ],
+      "available_models": [
+        "GFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
@@ -181,23 +142,21 @@
       "kind": "snow_cover",
       "description": "At least 2 cm forecast snow cover",
       "supporting_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
       "available_models": [
-        "GFS",
-        "IFS"
+        "GFS"
       ],
-      "supporting_model_count": 2,
-      "available_model_count": 2,
+      "supporting_model_count": 1,
+      "available_model_count": 1,
       "agreement_fraction": 1.0,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
     },
     {
       "date": "2026-12-28",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
+      "kind": "heavy_precipitation",
+      "description": "At least 10 mm daily precipitation",
       "supporting_models": [
         "GFS"
       ],
@@ -230,6 +189,22 @@
       "date": "2026-12-28",
       "kind": "snowfall",
       "description": "At least 2 cm forecast snowfall",
+      "supporting_models": [
+        "GFS"
+      ],
+      "available_models": [
+        "GFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 1,
+      "agreement_fraction": 1.0,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "snow_cover",
+      "description": "At least 2 cm forecast snow cover",
       "supporting_models": [
         "GFS"
       ],
