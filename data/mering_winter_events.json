@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-14T14:46:53.070733+00:00",
+  "source_retrieved_at_utc": "2026-12-14T18:29:45.125871+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -24,53 +24,6 @@
       "model_run_utc": "2026-12-14T06:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-20T20:00:00+00:00",
-      "end_utc": "2026-12-21T00:00:00+00:00",
-      "first_valid_time_utc": "2026-12-20T21:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.9,
-      "temperature_at_interval_start_c": 1.2,
-      "precipitation_mm": 1.12,
-      "valid_precipitation_hours": 4,
-      "interval_count": 4,
-      "weather_codes": [
-        51
-      ],
-      "fallback_fields": [
-        "precipitation",
-        "snowfall",
-        "temperature_2m",
-        "weather_code",
-        "wet_bulb_temperature_2m",
-        "wind_gusts_10m"
-      ],
-      "date": "2026-12-20",
-      "supporting_models": [
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-14T06:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "heavy_precipitation",
-      "description": "At least 10 mm daily precipitation",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
     }
   ]
 }
