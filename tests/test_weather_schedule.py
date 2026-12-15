@@ -16,8 +16,8 @@ class ScheduleTests(unittest.TestCase):
         for month in (1, 7, 11):
             for hour in (4, 9, 14, 18):
                 with self.subTest(month=month, hour=hour):
-                    cron = f'20 {hour} * * *'
-                    local = datetime(2026, month, 5, hour, 20, tzinfo=s.BERLIN)
+                    cron = f'7 {hour} * * *'
+                    local = datetime(2026, month, 5, hour, 7, tzinfo=s.BERLIN)
                     created = local.astimezone(timezone.utc)
                     self.assertTrue(s.should_run('schedule', cron, created))
                     self.assertEqual(s.scheduled_time(cron, created), created)
@@ -27,20 +27,25 @@ class ScheduleTests(unittest.TestCase):
             with self.subTest(cron=cron):
                 self.assertFalse(s.should_run('schedule', cron))
 
+    def test_old_local_slots_rejected(self):
+        for hour in (4, 9, 14, 18):
+            with self.subTest(hour=hour):
+                self.assertFalse(s.should_run('schedule', f'20 {hour} * * *'))
+
     def test_manual(self):
         self.assertTrue(s.should_run('workflow_dispatch'))
 
     def test_delay_across_dst(self):
         for month in (1, 7):
             with self.subTest(month=month):
-                local = datetime(2026, month, 5, 4, 20, tzinfo=s.BERLIN)
+                local = datetime(2026, month, 5, 4, 7, tzinfo=s.BERLIN)
                 expected = local.astimezone(timezone.utc)
-                self.assertEqual(s.scheduled_time('20 4 * * *', expected.replace(minute=expected.minute+5)), expected)
+                self.assertEqual(s.scheduled_time('7 4 * * *', expected.replace(minute=expected.minute+5)), expected)
 
     def test_previous_day(self):
         created = datetime(2026, 11, 5, 0, 0, tzinfo=timezone.utc)
-        expected = datetime(2026, 11, 4, 17, 20, tzinfo=timezone.utc)
-        self.assertEqual(s.scheduled_time('20 18 * * *', created), expected)
+        expected = datetime(2026, 11, 4, 17, 7, tzinfo=timezone.utc)
+        self.assertEqual(s.scheduled_time('7 18 * * *', created), expected)
 
 
 if __name__ == '__main__':
