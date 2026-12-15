@@ -4,13 +4,13 @@ on:
   workflow_dispatch:
   schedule:
     # Fixed Europe/Berlin local times year-round; DST handled by GitHub.
-    - cron: "20 4 * * *"
+    - cron: "7 4 * * *"
       timezone: "Europe/Berlin"
-    - cron: "20 9 * * *"
+    - cron: "7 9 * * *"
       timezone: "Europe/Berlin"
-    - cron: "20 14 * * *"
+    - cron: "7 14 * * *"
       timezone: "Europe/Berlin"
-    - cron: "20 18 * * *"
+    - cron: "7 18 * * *"
       timezone: "Europe/Berlin"
 
 permissions:
