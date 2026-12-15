@@ -6,7 +6,7 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 BERLIN = ZoneInfo('Europe/Berlin')
-CRONS = {f'20 {h} * * *': (h, 20) for h in (4, 9, 14, 18)}
+CRONS = {f'7 {h} * * *': (h, 7) for h in (4, 9, 14, 18)}
 
 def scheduled_time(cron, created_at):
     """Find latest scheduled Berlin wall-clock slot, including DST changes."""
