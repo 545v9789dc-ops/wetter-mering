@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-16T17:20:34.216872+00:00",
+  "source_retrieved_at_utc": "2026-12-16T18:50:57.302561+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -116,54 +116,6 @@
       "model_run_utc": "2026-12-16T06:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 1,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 1,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-28",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 1,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
     }
   ]
 }
