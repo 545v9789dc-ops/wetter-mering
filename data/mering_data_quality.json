@@ -1,27 +1,30 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-16T05:05:05.844982+00:00",
-  "status": "ok",
+  "checked_at_utc": "2026-12-16T06:34:22.156858+00:00",
+  "status": "degraded",
   "critical_count": 0,
-  "warning_count": 0,
+  "warning_count": 2,
   "critical": [],
-  "warnings": [],
+  "warnings": [
+    "AROME: fallback in 7 parameters (7 hourly values; rain=1h, gusts=1h; 5 other fields); source run(s): 16.12. 00:00 UTC; oldest age 6.6h",
+    "GFS: fallback in 15 parameters (1900 hourly values; rain=1h, gusts=378h, pressure=378h; 12 other fields); source run(s): 15.12. 18:00 UTC; oldest age 12.6h"
+  ],
   "sources": {
     "mering_models.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-16T04:59:53.785763+00:00",
+      "retrieved_at_utc": "2026-12-16T06:29:51.295793+00:00",
       "collection_status": "ok",
-      "age_hours": 0.09
+      "age_hours": 0.08
     },
     "mering_mosmix.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-16T05:04:59.179997+00:00",
+      "retrieved_at_utc": "2026-12-16T06:34:16.424551+00:00",
       "collection_status": "ok",
       "age_hours": 0.0
     },
     "mering_ensembles.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-16T05:05:01.075876+00:00",
+      "retrieved_at_utc": "2026-12-16T06:34:17.689718+00:00",
       "collection_status": null,
       "age_hours": 0.0
     }
@@ -31,7 +34,7 @@
       "status": "ok",
       "model_run_utc": "2026-12-16T03:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 2.08,
+      "run_age_hours": 3.57,
       "valid_hours_by_variable": {
         "temperature_2m": 49,
         "precipitation": 48,
@@ -45,7 +48,7 @@
       "status": "ok",
       "model_run_utc": "2026-12-16T00:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 5.08,
+      "run_age_hours": 6.57,
       "valid_hours_by_variable": {
         "temperature_2m": 121,
         "precipitation": 120,
@@ -57,37 +60,61 @@
     },
     "AROME": {
       "status": "ok",
-      "model_run_utc": "2026-12-16T00:00:00Z",
+      "model_run_utc": "2026-12-16T03:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 5.08,
+      "run_age_hours": 3.57,
       "valid_hours_by_variable": {
         "temperature_2m": 52,
-        "precipitation": 51,
+        "precipitation": 52,
         "wind_speed_10m": 52,
-        "wind_gusts_10m": 51,
+        "wind_gusts_10m": 52,
         "pressure_msl": 52
       },
-      "fallback_fields": []
+      "fallback_fields": [
+        "cloud_cover",
+        "cloud_cover_low",
+        "precipitation",
+        "sunshine_duration",
+        "sunshine_duration_minutes",
+        "weather_code",
+        "wind_gusts_10m"
+      ]
     },
     "GFS": {
       "status": "ok",
-      "model_run_utc": "2026-12-15T18:00:00Z",
+      "model_run_utc": "2026-12-16T00:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 11.08,
+      "run_age_hours": 6.57,
       "valid_hours_by_variable": {
         "temperature_2m": 384,
-        "precipitation": 383,
+        "precipitation": 384,
         "wind_speed_10m": 384,
-        "wind_gusts_10m": 384,
-        "pressure_msl": 384
+        "wind_gusts_10m": 378,
+        "pressure_msl": 378
       },
-      "fallback_fields": []
+      "fallback_fields": [
+        "cloud_cover",
+        "cloud_cover_high",
+        "cloud_cover_low",
+        "cloud_cover_mid",
+        "freezing_level_height",
+        "precipitation",
+        "pressure_msl",
+        "shortwave_radiation",
+        "snowfall",
+        "sunshine_duration",
+        "sunshine_duration_minutes",
+        "temperature_850hPa",
+        "visibility",
+        "weather_code",
+        "wind_gusts_10m"
+      ]
     },
     "IFS": {
       "status": "ok",
       "model_run_utc": "2026-12-15T18:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 11.08,
+      "run_age_hours": 12.57,
       "valid_hours_by_variable": {
         "temperature_2m": 147,
         "precipitation": 144,
@@ -101,7 +128,7 @@
       "status": "ok",
       "model_run_utc": "2026-12-15T18:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 11.08,
+      "run_age_hours": 12.57,
       "valid_hours_by_variable": {
         "temperature_2m": 61,
         "precipitation": 60,
