@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-17T15:00:06.186484+00:00",
+  "source_retrieved_at_utc": "2026-12-17T18:06:44.503595+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -49,52 +49,29 @@
       "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
-      "date": "2026-12-28",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
+      "kind": "near_freezing_liquid_precipitation",
+      "start_utc": "2026-12-24T03:00:00+00:00",
+      "end_utc": "2026-12-24T04:00:00+00:00",
+      "first_valid_time_utc": "2026-12-24T04:00:00+00:00",
+      "temperature_at_first_valid_time_c": 1.0,
+      "temperature_at_interval_start_c": 0.8,
+      "precipitation_mm": 0.03,
+      "valid_precipitation_hours": 1,
+      "interval_count": 1,
+      "weather_codes": [
+        51
+      ],
+      "fallback_fields": [
+        "wind_gusts_10m"
+      ],
+      "date": "2026-12-24",
       "supporting_models": [
         "GFS"
       ],
-      "available_models": [
-        "GFS"
-      ],
       "supporting_model_count": 1,
-      "available_model_count": 1,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-29",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 1,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "ice_day",
-      "description": "Daily maximum below 0 C",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 1,
-      "agreement_fraction": 1.0,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
+      "model_run_utc": "2026-12-17T12:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
     }
   ]
 }
