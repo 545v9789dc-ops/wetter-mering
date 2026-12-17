@@ -1,17 +1,17 @@
 {
-  "source_retrieved_at_utc": "2026-12-17T18:21:00.450044+00:00",
+  "source_retrieved_at_utc": "2026-12-17T21:09:11.931304+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
       "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-19T03:00:00+00:00",
-      "end_utc": "2026-12-19T06:00:00+00:00",
-      "first_valid_time_utc": "2026-12-19T04:00:00+00:00",
-      "temperature_at_first_valid_time_c": -0.9,
-      "temperature_at_interval_start_c": -0.9,
-      "precipitation_mm": 0.09,
-      "valid_precipitation_hours": 3,
-      "interval_count": 3,
+      "start_utc": "2026-12-19T22:00:00+00:00",
+      "end_utc": "2026-12-20T03:00:00+00:00",
+      "first_valid_time_utc": "2026-12-19T23:00:00+00:00",
+      "temperature_at_first_valid_time_c": 0.9,
+      "temperature_at_interval_start_c": 1.2,
+      "precipitation_mm": 0.15,
+      "valid_precipitation_hours": 5,
+      "interval_count": 5,
       "weather_codes": [
         51
       ],
@@ -21,30 +21,30 @@
         "IFS"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-17T06:00:00Z",
+      "model_run_utc": "2026-12-17T12:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
       "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-19T21:00:00+00:00",
-      "end_utc": "2026-12-20T03:00:00+00:00",
-      "first_valid_time_utc": "2026-12-19T22:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.3,
-      "temperature_at_interval_start_c": 0.5,
-      "precipitation_mm": 0.42,
-      "valid_precipitation_hours": 6,
-      "interval_count": 6,
+      "start_utc": "2026-12-20T06:00:00+00:00",
+      "end_utc": "2026-12-20T07:00:00+00:00",
+      "first_valid_time_utc": "2026-12-20T07:00:00+00:00",
+      "temperature_at_first_valid_time_c": 0.6,
+      "temperature_at_interval_start_c": -0.0,
+      "precipitation_mm": 0.17,
+      "valid_precipitation_hours": 1,
+      "interval_count": 1,
       "weather_codes": [
         51
       ],
       "fallback_fields": [],
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "supporting_models": [
         "IFS"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-17T06:00:00Z",
+      "model_run_utc": "2026-12-17T12:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
     },
@@ -61,9 +61,7 @@
       "weather_codes": [
         51
       ],
-      "fallback_fields": [
-        "wind_gusts_10m"
-      ],
+      "fallback_fields": [],
       "date": "2026-12-24",
       "supporting_models": [
         "GFS"
