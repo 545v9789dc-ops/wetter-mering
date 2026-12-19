@@ -1,7 +1,30 @@
 {
-  "source_retrieved_at_utc": "2026-12-19T17:34:29.223632+00:00",
+  "source_retrieved_at_utc": "2026-12-19T19:08:01.104240+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
+    {
+      "kind": "near_freezing_liquid_precipitation",
+      "start_utc": "2026-12-20T02:00:00+00:00",
+      "end_utc": "2026-12-20T03:00:00+00:00",
+      "first_valid_time_utc": "2026-12-20T03:00:00+00:00",
+      "temperature_at_first_valid_time_c": 0.8,
+      "temperature_at_interval_start_c": 1.2,
+      "precipitation_mm": 0.1,
+      "valid_precipitation_hours": 1,
+      "interval_count": 1,
+      "weather_codes": [
+        61
+      ],
+      "fallback_fields": [],
+      "date": "2026-12-20",
+      "supporting_models": [
+        "ICON-D2"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-19T18:00:00Z",
+      "evidence_type": "hourly_screen",
+      "confidence_note": "Road temperature unknown; not an official warning"
+    },
     {
       "kind": "near_freezing_liquid_precipitation",
       "start_utc": "2026-12-20T03:00:00+00:00",
@@ -22,29 +45,6 @@
       ],
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-19T06:00:00Z",
-      "evidence_type": "hourly_screen",
-      "confidence_note": "Road temperature unknown; not an official warning"
-    },
-    {
-      "kind": "near_freezing_liquid_precipitation",
-      "start_utc": "2026-12-20T05:00:00+00:00",
-      "end_utc": "2026-12-20T06:00:00+00:00",
-      "first_valid_time_utc": "2026-12-20T06:00:00+00:00",
-      "temperature_at_first_valid_time_c": 0.8,
-      "temperature_at_interval_start_c": 0.4,
-      "precipitation_mm": 0.1,
-      "valid_precipitation_hours": 1,
-      "interval_count": 1,
-      "weather_codes": [
-        61
-      ],
-      "fallback_fields": [],
-      "date": "2026-12-20",
-      "supporting_models": [
-        "ICON-D2"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-19T15:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
     }
