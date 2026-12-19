@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-19T17:06:37.301000+00:00",
+  "retrieved_at_utc": "2026-12-19T17:39:07.692482+00:00",
   "source": "Open-Meteo Ensemble API",
   "models": {
     "GFS-ENS": {
@@ -105,27 +105,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 1.9,
+              "mean": 1.913,
               "min": 1.4,
-              "max": 2.3,
+              "max": 2.5,
               "p10": 1.6,
-              "p25": 1.725,
+              "p25": 1.7,
               "p50": 1.9,
-              "p75": 2.075,
-              "p90": 2.2,
+              "p75": 2.1,
+              "p90": 2.21,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 6.96,
-              "min": 6.6,
-              "max": 7.7,
-              "p10": 6.7,
-              "p25": 6.8,
-              "p50": 6.9,
-              "p75": 7.1,
-              "p90": 7.21,
+              "mean": 6.457,
+              "min": 6.0,
+              "max": 6.9,
+              "p10": 6.1,
+              "p25": 6.3,
+              "p50": 6.45,
+              "p75": 6.6,
+              "p90": 6.8,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -153,13 +153,13 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 23.273,
+            "mean": 22.943,
             "min": 15.5,
             "max": 29.5,
-            "p10": 16.87,
-            "p25": 21.2,
+            "p10": 16.6,
+            "p25": 20.275,
             "p50": 24.3,
-            "p75": 25.725,
+            "p75": 25.2,
             "p90": 28.48
           },
           "snow_depth_max": {
@@ -243,27 +243,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 1.133,
-              "min": -0.0,
-              "max": 2.7,
-              "p10": 0.49,
-              "p25": 0.7,
-              "p50": 1.1,
-              "p75": 1.55,
-              "p90": 1.91,
+              "mean": 1.38,
+              "min": 0.3,
+              "max": 2.8,
+              "p10": 0.6,
+              "p25": 0.9,
+              "p50": 1.3,
+              "p75": 1.75,
+              "p90": 2.22,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 5.37,
-              "min": 4.0,
-              "max": 7.4,
-              "p10": 4.5,
-              "p25": 4.725,
-              "p50": 5.1,
-              "p75": 5.875,
-              "p90": 6.71,
+              "mean": 5.107,
+              "min": 3.8,
+              "max": 7.5,
+              "p10": 4.19,
+              "p25": 4.525,
+              "p50": 4.75,
+              "p75": 5.5,
+              "p90": 6.44,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -291,14 +291,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 27.753,
-            "min": 16.9,
-            "max": 40.3,
-            "p10": 21.13,
-            "p25": 23.2,
-            "p50": 27.4,
-            "p75": 33.4,
-            "p90": 35.37
+            "mean": 26.947,
+            "min": 13.7,
+            "max": 45.0,
+            "p10": 17.53,
+            "p25": 19.675,
+            "p50": 27.0,
+            "p75": 31.0,
+            "p90": 37.87
           },
           "snow_depth_max": {
             "unit": "m",
@@ -381,27 +381,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 2.423,
-              "min": 0.2,
-              "max": 4.2,
-              "p10": 1.16,
-              "p25": 1.8,
-              "p50": 2.4,
-              "p75": 3.2,
-              "p90": 3.91,
+              "mean": 2.52,
+              "min": 0.7,
+              "max": 4.0,
+              "p10": 1.29,
+              "p25": 1.725,
+              "p50": 2.55,
+              "p75": 3.3,
+              "p90": 3.9,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 5.187,
-              "min": 2.9,
-              "max": 6.7,
-              "p10": 4.29,
-              "p25": 4.725,
-              "p50": 5.25,
-              "p75": 5.775,
-              "p90": 6.02,
+              "mean": 5.44,
+              "min": 4.4,
+              "max": 6.4,
+              "p10": 4.6,
+              "p25": 4.9,
+              "p50": 5.5,
+              "p75": 6.05,
+              "p90": 6.2,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -429,14 +429,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 25.167,
-            "min": 4.7,
-            "max": 48.6,
-            "p10": 10.69,
-            "p25": 16.675,
-            "p50": 26.1,
-            "p75": 33.65,
-            "p90": 37.69
+            "mean": 32.027,
+            "min": 12.2,
+            "max": 46.8,
+            "p10": 23.11,
+            "p25": 26.375,
+            "p50": 31.5,
+            "p75": 37.05,
+            "p90": 43.94
           },
           "snow_depth_max": {
             "unit": "m",
@@ -454,7 +454,7 @@
         {
           "date": "2026-12-22",
           "probabilities": {
-            "frost_any_hour": 0.133,
+            "frost_any_hour": 0.167,
             "precipitation_ge_1mm": 0.1,
             "snowfall_positive": 0.033
           },
@@ -519,27 +519,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 0.83,
-              "min": -0.2,
-              "max": 2.9,
-              "p10": -0.2,
-              "p25": 0.225,
-              "p50": 0.45,
-              "p75": 1.35,
-              "p90": 2.07,
+              "mean": 0.597,
+              "min": -0.3,
+              "max": 3.2,
+              "p10": -0.1,
+              "p25": 0.0,
+              "p50": 0.2,
+              "p75": 0.675,
+              "p90": 1.82,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 4.91,
-              "min": 3.8,
-              "max": 5.9,
-              "p10": 4.38,
-              "p25": 4.425,
-              "p50": 4.9,
-              "p75": 5.375,
-              "p90": 5.6,
+              "mean": 5.213,
+              "min": 4.4,
+              "max": 6.3,
+              "p10": 4.7,
+              "p25": 5.0,
+              "p50": 5.2,
+              "p75": 5.4,
+              "p90": 5.71,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -567,14 +567,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 23.817,
-            "min": 7.2,
-            "max": 39.2,
-            "p10": 16.38,
-            "p25": 17.7,
-            "p50": 24.3,
-            "p75": 28.0,
-            "p90": 32.83
+            "mean": 23.583,
+            "min": 12.2,
+            "max": 41.0,
+            "p10": 15.5,
+            "p25": 17.075,
+            "p50": 22.3,
+            "p75": 29.625,
+            "p90": 33.64
           },
           "snow_depth_max": {
             "unit": "m",
@@ -592,7 +592,7 @@
         {
           "date": "2026-12-23",
           "probabilities": {
-            "frost_any_hour": 0.3,
+            "frost_any_hour": 0.467,
             "precipitation_ge_1mm": 0.4,
             "snowfall_positive": 0.4
           },
@@ -657,27 +657,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 0.69,
-              "min": -1.3,
-              "max": 2.8,
-              "p10": -0.4,
-              "p25": -0.2,
-              "p50": 0.45,
-              "p75": 1.3,
-              "p90": 2.25,
+              "mean": 0.363,
+              "min": -0.9,
+              "max": 2.7,
+              "p10": -0.51,
+              "p25": -0.5,
+              "p50": 0.15,
+              "p75": 1.0,
+              "p90": 1.73,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 3.58,
-              "min": 2.4,
-              "max": 4.8,
-              "p10": 2.89,
-              "p25": 3.1,
-              "p50": 3.7,
-              "p75": 4.0,
-              "p90": 4.21,
+              "mean": 3.997,
+              "min": 1.8,
+              "max": 5.3,
+              "p10": 3.1,
+              "p25": 3.425,
+              "p50": 4.1,
+              "p75": 4.5,
+              "p90": 4.93,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -705,14 +705,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 26.793,
-            "min": 9.4,
-            "max": 61.6,
-            "p10": 13.79,
-            "p25": 16.6,
-            "p50": 25.4,
-            "p75": 34.175,
-            "p90": 44.08
+            "mean": 41.843,
+            "min": 14.8,
+            "max": 64.8,
+            "p10": 18.7,
+            "p25": 29.2,
+            "p50": 41.05,
+            "p75": 57.95,
+            "p90": 61.38
           },
           "snow_depth_max": {
             "unit": "m",
@@ -730,7 +730,7 @@
         {
           "date": "2026-12-24",
           "probabilities": {
-            "frost_any_hour": 0.3,
+            "frost_any_hour": 0.133,
             "precipitation_ge_1mm": 0.3,
             "snowfall_positive": 0.367
           },
@@ -795,27 +795,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 0.62,
-              "min": -2.0,
-              "max": 3.4,
-              "p10": -1.12,
-              "p25": -0.4,
-              "p50": 0.9,
-              "p75": 1.525,
-              "p90": 2.11,
+              "mean": 1.487,
+              "min": -0.7,
+              "max": 4.7,
+              "p10": -0.14,
+              "p25": 0.35,
+              "p50": 1.05,
+              "p75": 3.0,
+              "p90": 3.9,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 4.0,
-              "min": 1.9,
-              "max": 7.0,
-              "p10": 2.48,
-              "p25": 3.05,
-              "p50": 3.7,
-              "p75": 4.575,
-              "p90": 5.92,
+              "mean": 5.52,
+              "min": 3.0,
+              "max": 7.5,
+              "p10": 3.88,
+              "p25": 4.675,
+              "p50": 5.85,
+              "p75": 6.275,
+              "p90": 6.6,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -843,14 +843,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 26.973,
-            "min": 4.3,
-            "max": 66.2,
-            "p10": 9.49,
-            "p25": 12.075,
-            "p50": 22.3,
-            "p75": 41.425,
-            "p90": 49.37
+            "mean": 46.103,
+            "min": 9.0,
+            "max": 77.4,
+            "p10": 22.72,
+            "p25": 31.475,
+            "p50": 52.75,
+            "p75": 60.5,
+            "p90": 65.9
           },
           "snow_depth_max": {
             "unit": "m",
@@ -868,7 +868,7 @@
         {
           "date": "2026-12-25",
           "probabilities": {
-            "frost_any_hour": 0.467,
+            "frost_any_hour": 0.2,
             "precipitation_ge_1mm": 0.3,
             "snowfall_positive": 0.1
           },
@@ -933,27 +933,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 0.687,
-              "min": -2.0,
-              "max": 5.4,
-              "p10": -1.53,
-              "p25": -0.675,
-              "p50": 0.05,
-              "p75": 2.175,
-              "p90": 3.15,
+              "mean": 1.617,
+              "min": -1.0,
+              "max": 5.6,
+              "p10": -0.41,
+              "p25": 0.075,
+              "p50": 1.1,
+              "p75": 3.175,
+              "p90": 3.95,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 4.74,
-              "min": 2.0,
-              "max": 7.8,
-              "p10": 2.7,
-              "p25": 3.475,
-              "p50": 4.7,
-              "p75": 6.125,
-              "p90": 7.31,
+              "mean": 5.547,
+              "min": 3.2,
+              "max": 7.4,
+              "p10": 4.29,
+              "p25": 4.625,
+              "p50": 5.4,
+              "p75": 6.475,
+              "p90": 6.74,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -981,14 +981,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 27.703,
-            "min": 7.9,
-            "max": 53.6,
-            "p10": 10.03,
-            "p25": 16.95,
-            "p50": 26.85,
-            "p75": 37.825,
-            "p90": 45.25
+            "mean": 30.917,
+            "min": 6.5,
+            "max": 63.7,
+            "p10": 9.36,
+            "p25": 18.7,
+            "p50": 32.4,
+            "p75": 43.15,
+            "p90": 50.33
           },
           "snow_depth_max": {
             "unit": "m",
@@ -1006,7 +1006,7 @@
         {
           "date": "2026-12-26",
           "probabilities": {
-            "frost_any_hour": 0.4,
+            "frost_any_hour": 0.267,
             "precipitation_ge_1mm": 0.133,
             "snowfall_positive": 0.1
           },
@@ -1071,27 +1071,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 1.117,
-              "min": -2.1,
-              "max": 5.9,
-              "p10": -1.25,
-              "p25": -0.7,
-              "p50": 0.95,
-              "p75": 2.575,
-              "p90": 4.23,
+              "mean": 1.433,
+              "min": -1.6,
+              "max": 5.4,
+              "p10": -0.91,
+              "p25": -0.075,
+              "p50": 0.8,
+              "p75": 2.975,
+              "p90": 5.0,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 5.803,
-              "min": 2.0,
+              "mean": 6.013,
+              "min": 1.6,
               "max": 9.7,
-              "p10": 2.58,
-              "p25": 3.6,
-              "p50": 6.35,
-              "p75": 7.725,
-              "p90": 8.51,
+              "p10": 2.86,
+              "p25": 4.525,
+              "p50": 6.1,
+              "p75": 7.8,
+              "p90": 8.65,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -1119,14 +1119,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 23.877,
-            "min": 7.6,
-            "max": 47.5,
-            "p10": 9.29,
-            "p25": 15.1,
-            "p50": 23.95,
-            "p75": 30.425,
-            "p90": 39.26
+            "mean": 19.833,
+            "min": 8.3,
+            "max": 39.2,
+            "p10": 9.7,
+            "p25": 14.15,
+            "p50": 19.1,
+            "p75": 24.025,
+            "p90": 30.6
           },
           "snow_depth_max": {
             "unit": "m",
@@ -1144,7 +1144,7 @@
         {
           "date": "2026-12-27",
           "probabilities": {
-            "frost_any_hour": 0.533,
+            "frost_any_hour": 0.4,
             "precipitation_ge_1mm": 0.233,
             "snowfall_positive": 0.2
           },
@@ -1209,27 +1209,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 0.253,
-              "min": -2.5,
-              "max": 4.1,
-              "p10": -1.63,
-              "p25": -1.25,
-              "p50": -0.45,
-              "p75": 1.825,
-              "p90": 2.86,
+              "mean": 0.577,
+              "min": -2.6,
+              "max": 4.3,
+              "p10": -2.2,
+              "p25": -1.2,
+              "p50": 0.5,
+              "p75": 2.425,
+              "p90": 3.23,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 4.917,
-              "min": 1.0,
-              "max": 9.5,
-              "p10": 2.0,
-              "p25": 2.95,
-              "p50": 5.2,
-              "p75": 6.6,
-              "p90": 7.56,
+              "mean": 5.183,
+              "min": 1.5,
+              "max": 9.2,
+              "p10": 2.28,
+              "p25": 3.025,
+              "p50": 5.85,
+              "p75": 7.15,
+              "p90": 7.73,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -1257,14 +1257,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 31.013,
-            "min": 10.4,
-            "max": 56.5,
-            "p10": 15.55,
-            "p25": 18.925,
-            "p50": 28.25,
-            "p75": 39.2,
-            "p90": 54.77
+            "mean": 30.727,
+            "min": 8.6,
+            "max": 56.9,
+            "p10": 9.4,
+            "p25": 19.975,
+            "p50": 32.6,
+            "p75": 39.425,
+            "p90": 50.87
           },
           "snow_depth_max": {
             "unit": "m",
@@ -1282,7 +1282,7 @@
         {
           "date": "2026-12-28",
           "probabilities": {
-            "frost_any_hour": 0.6,
+            "frost_any_hour": 0.533,
             "precipitation_ge_1mm": 0.2,
             "snowfall_positive": 0.3
           },
@@ -1347,27 +1347,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 0.21,
-              "min": -3.0,
-              "max": 5.7,
-              "p10": -2.52,
-              "p25": -1.75,
-              "p50": -0.6,
-              "p75": 2.2,
-              "p90": 3.42,
+              "mean": 0.167,
+              "min": -2.8,
+              "max": 4.4,
+              "p10": -2.22,
+              "p25": -1.35,
+              "p50": -0.15,
+              "p75": 1.05,
+              "p90": 3.14,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 30,
-              "mean": 4.017,
-              "min": 0.1,
-              "max": 9.8,
-              "p10": 0.84,
-              "p25": 2.425,
-              "p50": 3.9,
-              "p75": 5.55,
-              "p90": 7.44,
+              "mean": 4.417,
+              "min": 0.8,
+              "max": 9.6,
+              "p10": 1.74,
+              "p25": 3.025,
+              "p50": 4.3,
+              "p75": 5.925,
+              "p90": 6.92,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -1395,14 +1395,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 30,
-            "mean": 31.133,
-            "min": 6.5,
-            "max": 90.0,
-            "p10": 9.29,
-            "p25": 14.95,
-            "p50": 30.75,
-            "p75": 39.95,
-            "p90": 50.08
+            "mean": 28.63,
+            "min": 8.3,
+            "max": 64.1,
+            "p10": 11.12,
+            "p25": 15.85,
+            "p50": 28.1,
+            "p75": 38.05,
+            "p90": 51.05
           },
           "snow_depth_max": {
             "unit": "m",
@@ -1439,9 +1439,9 @@
                 "partial_members": 30,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 10,
-                "maximum_valid_hours": 10,
-                "valid_value_fraction": 0.417
+                "minimum_valid_hours": 16,
+                "maximum_valid_hours": 16,
+                "valid_value_fraction": 0.667
               },
               "precipitation": {
                 "complete_members": 0,
@@ -1466,9 +1466,9 @@
                 "partial_members": 30,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 10,
-                "maximum_valid_hours": 10,
-                "valid_value_fraction": 0.417
+                "minimum_valid_hours": 16,
+                "maximum_valid_hours": 16,
+                "valid_value_fraction": 0.667
               },
               "snow_depth": {
                 "complete_members": 0,
@@ -7654,15 +7654,15 @@
         "fields": {
           "wind_gusts_10m": {
             "unit": "km/h",
-            "valid_values": 7470,
+            "valid_values": 7650,
             "status": "partial",
             "complete_members": 0,
             "partial_members": 30,
             "empty_members": 0,
             "missing_field_members": 0,
-            "minimum_valid_hours": 249,
-            "maximum_valid_hours": 249,
-            "valid_value_fraction": 0.692
+            "minimum_valid_hours": 255,
+            "maximum_valid_hours": 255,
+            "valid_value_fraction": 0.708
           },
           "snow_depth": {
             "unit": "m",
@@ -7693,7 +7693,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-19T06:00:00Z",
         "last_run_availability_utc": "2026-12-19T11:47:28Z",
-        "metadata_checked_at_utc": "2026-12-19T17:06:40.936574Z",
+        "metadata_checked_at_utc": "2026-12-19T17:39:10.409398Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ncep_gefs025/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
@@ -15411,7 +15411,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-19T06:00:00Z",
         "last_run_availability_utc": "2026-12-19T14:54:29Z",
-        "metadata_checked_at_utc": "2026-12-19T17:06:44.865269Z",
+        "metadata_checked_at_utc": "2026-12-19T17:39:13.571639Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ecmwf_ifs025_ensemble/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
