@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-20T06:41:58.325377+00:00",
+  "retrieved_at_utc": "2026-12-20T09:18:58.749453+00:00",
   "source": "Open-Meteo Ensemble API",
   "models": {
     "GFS-ENS": {
@@ -7693,7 +7693,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-20T00:00:00Z",
         "last_run_availability_utc": "2026-12-20T05:44:05Z",
-        "metadata_checked_at_utc": "2026-12-20T06:42:00.203407Z",
+        "metadata_checked_at_utc": "2026-12-20T09:19:01.218612Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ncep_gefs025/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
@@ -15411,7 +15411,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-19T18:00:00Z",
         "last_run_availability_utc": "2026-12-20T02:49:17Z",
-        "metadata_checked_at_utc": "2026-12-20T06:42:02.494441Z",
+        "metadata_checked_at_utc": "2026-12-20T09:19:04.268421Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ecmwf_ifs025_ensemble/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
