@@ -1,12 +1,12 @@
 {
-  "source_retrieved_at_utc": "2026-12-23T09:47:47.990363+00:00",
+  "source_retrieved_at_utc": "2026-12-23T10:19:15.436421+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
       "value": 44.1,
       "start_utc": "2026-12-23T22:00:00+00:00",
       "end_utc": "2026-12-25T22:00:00+00:00",
-      "complete_windows": 70,
+      "complete_windows": 69,
       "date": "2026-12-23",
       "kind": "rolling_precipitation_mm",
       "window_hours": 48,
@@ -17,22 +17,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-23T06:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-22T18:00:00Z",
-            "source_age_hours": 15.8,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
@@ -76,10 +61,10 @@
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
-      "value": 67.7,
-      "start_utc": "2026-12-24T09:00:00+00:00",
-      "end_utc": "2026-12-24T10:00:00+00:00",
-      "complete_windows": 45,
+      "value": 69.1,
+      "start_utc": "2026-12-24T10:00:00+00:00",
+      "end_utc": "2026-12-24T11:00:00+00:00",
+      "complete_windows": 47,
       "date": "2026-12-24",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -88,7 +73,7 @@
         "ICON-D2"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-23T06:00:00Z",
+      "model_run_utc": "2026-12-23T09:00:00Z",
       "evidence_type": "rolling_screen",
       "fallback_metadata": {
         "status": "fallback",
@@ -99,8 +84,8 @@
         "sources": [
           {
             "source_model": "icon_d2",
-            "source_run_utc": "2026-12-22T21:00:00Z",
-            "source_age_hours": 12.8,
+            "source_run_utc": "2026-12-23T06:00:00Z",
+            "source_age_hours": 4.32,
             "origin": "previous_json",
             "recovered_hours": 1
           }
@@ -112,7 +97,7 @@
       "value": 66.2,
       "start_utc": "2026-12-24T11:00:00+00:00",
       "end_utc": "2026-12-24T12:00:00+00:00",
-      "complete_windows": 117,
+      "complete_windows": 116,
       "date": "2026-12-24",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -123,29 +108,14 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-23T06:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-22T18:00:00Z",
-            "source_age_hours": 15.8,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
       "value": 34.1,
       "start_utc": "2026-12-24T20:00:00+00:00",
       "end_utc": "2026-12-25T20:00:00+00:00",
-      "complete_windows": 94,
+      "complete_windows": 93,
       "date": "2026-12-24",
       "kind": "rolling_precipitation_mm",
       "window_hours": 24,
@@ -156,22 +126,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-23T06:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-22T18:00:00Z",
-            "source_age_hours": 15.8,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
@@ -200,7 +155,7 @@
       "value": 24.0,
       "start_utc": "2026-12-25T04:00:00+00:00",
       "end_utc": "2026-12-25T16:00:00+00:00",
-      "complete_windows": 106,
+      "complete_windows": 105,
       "date": "2026-12-25",
       "kind": "rolling_precipitation_mm",
       "window_hours": 12,
@@ -211,22 +166,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-23T06:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-22T18:00:00Z",
-            "source_age_hours": 15.8,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
