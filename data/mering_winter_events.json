@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2026-12-24T10:05:06.181732+00:00",
+  "source_retrieved_at_utc": "2026-12-24T10:38:30.502143+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -17,55 +17,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-24T03:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "meteofrance_arome_france",
-            "source_run_utc": "2026-12-24T00:00:00Z",
-            "source_age_hours": 10.09,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
-    {
-      "value": 60.5,
-      "start_utc": "2026-12-24T10:00:00+00:00",
-      "end_utc": "2026-12-24T11:00:00+00:00",
-      "complete_windows": 44,
-      "date": "2026-12-24",
-      "kind": "rolling_wind_gusts_kmh",
-      "window_hours": 1,
-      "screen_threshold": 60,
-      "supporting_models": [
-        "ICON-D2"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-24T06:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_d2",
-            "source_run_utc": "2026-12-24T00:00:00Z",
-            "source_age_hours": 10.09,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
