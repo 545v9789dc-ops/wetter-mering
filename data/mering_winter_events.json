@@ -1,25 +1,7 @@
 {
-  "source_retrieved_at_utc": "2026-12-25T19:16:56.095171+00:00",
+  "source_retrieved_at_utc": "2026-12-25T21:55:19.028560+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
-    {
-      "value": 60.1,
-      "start_utc": "2026-12-28T09:00:00+00:00",
-      "end_utc": "2026-12-28T10:00:00+00:00",
-      "complete_windows": 113,
-      "date": "2026-12-28",
-      "kind": "rolling_wind_gusts_kmh",
-      "window_hours": 1,
-      "screen_threshold": 60,
-      "supporting_models": [
-        "ICON-EU"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-25T12:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
     {
       "value": 61.6,
       "start_utc": "2026-12-28T10:00:00+00:00",
@@ -62,6 +44,41 @@
       "confidence_note": "Road temperature unknown; not an official warning"
     },
     {
+      "value": 61.9,
+      "start_utc": "2027-01-01T12:00:00+00:00",
+      "end_utc": "2027-01-01T13:00:00+00:00",
+      "complete_windows": 104,
+      "date": "2027-01-01",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-25T12:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 3,
+        "recovered_indices": [
+          0,
+          1,
+          2
+        ],
+        "sources": [
+          {
+            "source_model": "ecmwf_ifs025",
+            "source_run_utc": "2026-12-25T06:00:00Z",
+            "source_age_hours": 15.92,
+            "origin": "previous_json",
+            "recovered_hours": 3
+          }
+        ]
+      },
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
       "kind": "near_freezing_liquid_precipitation",
       "start_utc": "2027-01-01T14:00:00+00:00",
       "end_utc": "2027-01-01T18:00:00+00:00",
@@ -83,6 +100,74 @@
       "model_run_utc": "2026-12-25T12:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "snow_cover",
+      "description": "At least 2 cm forecast snow cover",
+      "supporting_models": [
+        "IFS"
+      ],
+      "available_models": [
+        "GFS",
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 2,
+      "agreement_fraction": 0.5,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "snow_cover",
+      "description": "At least 2 cm forecast snow cover",
+      "supporting_models": [
+        "IFS"
+      ],
+      "available_models": [
+        "GFS",
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 2,
+      "agreement_fraction": 0.5,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "heavy_precipitation",
+      "description": "At least 10 mm daily precipitation",
+      "supporting_models": [
+        "IFS"
+      ],
+      "available_models": [
+        "GFS",
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 2,
+      "agreement_fraction": 0.5,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "snowfall",
+      "description": "At least 2 cm forecast snowfall",
+      "supporting_models": [
+        "IFS"
+      ],
+      "available_models": [
+        "GFS",
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 2,
+      "agreement_fraction": 0.5,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
     }
   ]
 }
