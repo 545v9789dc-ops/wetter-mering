@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-26T09:14:56.603977+00:00",
+  "retrieved_at_utc": "2026-12-26T09:47:10.018565+00:00",
   "source": "Open-Meteo Ensemble API",
   "models": {
     "GFS-ENS": {
@@ -7693,7 +7693,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-26T00:00:00Z",
         "last_run_availability_utc": "2026-12-26T05:42:54Z",
-        "metadata_checked_at_utc": "2026-12-26T09:14:59.604372Z",
+        "metadata_checked_at_utc": "2026-12-26T09:47:12.418912Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ncep_gefs025/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
@@ -7823,27 +7823,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 2.274,
-              "min": 1.3,
-              "max": 2.9,
-              "p10": 1.79,
-              "p25": 2.0,
-              "p50": 2.3,
-              "p75": 2.575,
+              "mean": 2.256,
+              "min": 1.4,
+              "max": 2.8,
+              "p10": 1.7,
+              "p25": 1.925,
+              "p50": 2.4,
+              "p75": 2.6,
               "p90": 2.7,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 8.116,
-              "min": 6.6,
-              "max": 9.6,
-              "p10": 7.3,
+              "mean": 7.916,
+              "min": 7.1,
+              "max": 8.8,
+              "p10": 7.4,
               "p25": 7.6,
               "p50": 7.9,
-              "p75": 8.65,
-              "p90": 9.31,
+              "p75": 8.2,
+              "p90": 8.4,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -7896,7 +7896,7 @@
         {
           "date": "2026-12-27",
           "probabilities": {
-            "frost_any_hour": 0.08,
+            "frost_any_hour": 0.02,
             "precipitation_ge_1mm": 0.96,
             "snowfall_positive": 0.12
           },
@@ -7961,27 +7961,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 1.73,
-              "min": -0.7,
-              "max": 4.4,
-              "p10": 0.09,
-              "p25": 0.625,
-              "p50": 1.65,
-              "p75": 2.775,
-              "p90": 3.41,
+              "mean": 2.53,
+              "min": -0.3,
+              "max": 3.9,
+              "p10": 1.37,
+              "p25": 2.1,
+              "p50": 2.7,
+              "p75": 3.3,
+              "p90": 3.42,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 5.36,
-              "min": 4.4,
-              "max": 6.5,
-              "p10": 4.8,
+              "mean": 5.39,
+              "min": 4.1,
+              "max": 6.4,
+              "p10": 4.79,
               "p25": 5.0,
-              "p50": 5.35,
-              "p75": 5.7,
-              "p90": 6.0,
+              "p50": 5.4,
+              "p75": 5.8,
+              "p90": 6.11,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8034,7 +8034,7 @@
         {
           "date": "2026-12-28",
           "probabilities": {
-            "frost_any_hour": 0.06,
+            "frost_any_hour": 0.02,
             "precipitation_ge_1mm": 0.612,
             "snowfall_positive": 0.08
           },
@@ -8099,27 +8099,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 1.884,
-              "min": -0.7,
+              "mean": 3.01,
+              "min": -0.1,
               "max": 5.1,
-              "p10": 0.28,
-              "p25": 0.825,
-              "p50": 1.65,
-              "p75": 2.8,
-              "p90": 3.65,
+              "p10": 1.69,
+              "p25": 2.2,
+              "p50": 3.0,
+              "p75": 3.775,
+              "p90": 4.61,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 6.49,
-              "min": 4.2,
-              "max": 8.0,
-              "p10": 5.59,
-              "p25": 5.9,
-              "p50": 6.7,
-              "p75": 6.975,
-              "p90": 7.6,
+              "mean": 6.894,
+              "min": 6.1,
+              "max": 8.9,
+              "p10": 6.2,
+              "p25": 6.5,
+              "p50": 6.85,
+              "p75": 7.175,
+              "p90": 7.51,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8237,27 +8237,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 3.584,
-              "min": 0.4,
-              "max": 5.7,
-              "p10": 2.39,
-              "p25": 3.025,
-              "p50": 3.6,
-              "p75": 4.4,
-              "p90": 4.8,
+              "mean": 3.312,
+              "min": 1.3,
+              "max": 5.1,
+              "p10": 2.2,
+              "p25": 2.725,
+              "p50": 3.3,
+              "p75": 3.775,
+              "p90": 4.42,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 7.272,
+              "mean": 7.136,
               "min": 5.8,
-              "max": 9.0,
-              "p10": 6.69,
-              "p25": 7.0,
-              "p50": 7.2,
-              "p75": 7.7,
-              "p90": 7.91,
+              "max": 8.6,
+              "p10": 6.39,
+              "p25": 6.8,
+              "p50": 7.15,
+              "p75": 7.575,
+              "p90": 7.8,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8310,7 +8310,7 @@
         {
           "date": "2026-12-30",
           "probabilities": {
-            "frost_any_hour": 0.1,
+            "frost_any_hour": 0.06,
             "precipitation_ge_1mm": 0.56,
             "snowfall_positive": 0.06
           },
@@ -8375,27 +8375,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 1.772,
-              "min": -1.9,
-              "max": 4.4,
-              "p10": 0.16,
-              "p25": 1.0,
+              "mean": 1.862,
+              "min": -1.8,
+              "max": 5.4,
+              "p10": 0.38,
+              "p25": 0.9,
               "p50": 1.75,
-              "p75": 2.925,
+              "p75": 2.875,
               "p90": 3.4,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 7.078,
-              "min": 4.4,
-              "max": 9.0,
-              "p10": 5.59,
-              "p25": 6.4,
-              "p50": 7.2,
-              "p75": 7.85,
-              "p90": 8.21,
+              "mean": 7.128,
+              "min": 5.1,
+              "max": 8.9,
+              "p10": 6.17,
+              "p25": 6.6,
+              "p50": 7.15,
+              "p75": 7.7,
+              "p90": 8.01,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8448,7 +8448,7 @@
         {
           "date": "2026-12-31",
           "probabilities": {
-            "frost_any_hour": 0.3,
+            "frost_any_hour": 0.08,
             "precipitation_ge_1mm": 0.98,
             "snowfall_positive": 0.68
           },
@@ -8513,27 +8513,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 0.268,
-              "min": -1.6,
-              "max": 2.1,
-              "p10": -0.83,
-              "p25": -0.35,
-              "p50": 0.3,
-              "p75": 0.8,
-              "p90": 1.4,
+              "mean": 1.018,
+              "min": -0.7,
+              "max": 3.0,
+              "p10": 0.1,
+              "p25": 0.5,
+              "p50": 1.15,
+              "p75": 1.4,
+              "p90": 1.7,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 4.44,
-              "min": 2.9,
+              "mean": 4.904,
+              "min": 3.2,
               "max": 7.0,
-              "p10": 3.3,
-              "p25": 3.8,
-              "p50": 4.2,
-              "p75": 4.975,
-              "p90": 6.0,
+              "p10": 3.79,
+              "p25": 4.225,
+              "p50": 4.8,
+              "p75": 5.475,
+              "p90": 6.22,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8586,7 +8586,7 @@
         {
           "date": "2027-01-01",
           "probabilities": {
-            "frost_any_hour": 0.74,
+            "frost_any_hour": 0.8,
             "precipitation_ge_1mm": 0.64,
             "snowfall_positive": 0.94
           },
@@ -8651,27 +8651,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.716,
-              "min": -3.1,
-              "max": 1.0,
-              "p10": -1.71,
-              "p25": -1.2,
+              "mean": -0.712,
+              "min": -2.7,
+              "max": 1.3,
+              "p10": -1.8,
+              "p25": -1.175,
               "p50": -0.65,
-              "p75": -0.025,
-              "p90": 0.31,
+              "p75": -0.325,
+              "p90": 0.41,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 2.122,
-              "min": 0.3,
-              "max": 6.0,
-              "p10": 1.09,
-              "p25": 1.4,
-              "p50": 2.0,
-              "p75": 2.5,
-              "p90": 3.5,
+              "mean": 2.91,
+              "min": 0.4,
+              "max": 5.4,
+              "p10": 1.78,
+              "p25": 2.3,
+              "p50": 3.0,
+              "p75": 3.5,
+              "p90": 3.8,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8724,7 +8724,7 @@
         {
           "date": "2027-01-02",
           "probabilities": {
-            "frost_any_hour": 0.82,
+            "frost_any_hour": 0.88,
             "precipitation_ge_1mm": 0.531,
             "snowfall_positive": 0.88
           },
@@ -8789,27 +8789,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -2.082,
-              "min": -5.6,
-              "max": 2.7,
-              "p10": -4.14,
-              "p25": -3.6,
-              "p50": -2.25,
-              "p75": -0.55,
-              "p90": 0.52,
+              "mean": -1.93,
+              "min": -5.1,
+              "max": 1.8,
+              "p10": -4.11,
+              "p25": -2.9,
+              "p50": -2.0,
+              "p75": -1.0,
+              "p90": 0.05,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 2.996,
-              "min": -0.2,
-              "max": 8.2,
+              "mean": 2.56,
+              "min": -0.1,
+              "max": 7.9,
               "p10": 0.68,
-              "p25": 1.375,
-              "p50": 2.5,
-              "p75": 4.1,
-              "p90": 6.15,
+              "p25": 1.425,
+              "p50": 2.2,
+              "p75": 3.1,
+              "p90": 5.3,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -8862,7 +8862,7 @@
         {
           "date": "2027-01-03",
           "probabilities": {
-            "frost_any_hour": 0.5,
+            "frost_any_hour": 0.72,
             "precipitation_ge_1mm": 0.78,
             "snowfall_positive": 0.66
           },
@@ -8927,27 +8927,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.826,
-              "min": -7.8,
+              "mean": -1.616,
+              "min": -6.5,
               "max": 5.2,
-              "p10": -5.61,
-              "p25": -3.35,
-              "p50": -0.1,
-              "p75": 1.675,
-              "p90": 2.82,
+              "p10": -5.02,
+              "p25": -3.775,
+              "p50": -2.4,
+              "p75": 0.25,
+              "p90": 2.97,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 4.012,
-              "min": -2.4,
-              "max": 10.6,
-              "p10": 1.12,
-              "p25": 2.225,
-              "p50": 4.25,
-              "p75": 5.825,
-              "p90": 7.74,
+              "mean": 3.154,
+              "min": -1.3,
+              "max": 8.9,
+              "p10": -0.5,
+              "p25": 0.4,
+              "p50": 2.8,
+              "p75": 5.95,
+              "p90": 7.21,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -9000,7 +9000,7 @@
         {
           "date": "2027-01-04",
           "probabilities": {
-            "frost_any_hour": 0.42,
+            "frost_any_hour": 0.64,
             "precipitation_ge_1mm": 0.816,
             "snowfall_positive": 0.84
           },
@@ -9065,27 +9065,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.382,
-              "min": -8.6,
-              "max": 5.2,
-              "p10": -3.87,
-              "p25": -1.925,
-              "p50": 0.5,
-              "p75": 1.275,
-              "p90": 2.91,
+              "mean": -1.734,
+              "min": -8.5,
+              "max": 4.3,
+              "p10": -5.19,
+              "p25": -4.075,
+              "p50": -1.9,
+              "p75": 0.8,
+              "p90": 1.61,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 3.456,
-              "min": -2.3,
-              "max": 10.2,
-              "p10": -0.54,
-              "p25": 1.425,
-              "p50": 3.8,
-              "p75": 4.95,
-              "p90": 7.28,
+              "mean": 2.78,
+              "min": -2.2,
+              "max": 8.9,
+              "p10": -1.53,
+              "p25": 0.3,
+              "p50": 3.05,
+              "p75": 5.4,
+              "p90": 6.22,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -9138,7 +9138,7 @@
         {
           "date": "2027-01-05",
           "probabilities": {
-            "frost_any_hour": 0.5,
+            "frost_any_hour": 0.6,
             "precipitation_ge_1mm": 0.8,
             "snowfall_positive": 0.86
           },
@@ -9203,27 +9203,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.838,
-              "min": -7.7,
-              "max": 4.5,
-              "p10": -5.51,
-              "p25": -2.7,
-              "p50": -0.05,
-              "p75": 0.85,
-              "p90": 2.1,
+              "mean": -2.032,
+              "min": -10.0,
+              "max": 5.7,
+              "p10": -6.6,
+              "p25": -4.95,
+              "p50": -1.55,
+              "p75": 0.875,
+              "p90": 1.73,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 3.156,
-              "min": -2.3,
-              "max": 9.9,
-              "p10": 0.26,
-              "p25": 1.625,
-              "p50": 3.05,
-              "p75": 4.175,
-              "p90": 6.47,
+              "mean": 2.712,
+              "min": -3.2,
+              "max": 11.0,
+              "p10": -1.51,
+              "p25": -0.325,
+              "p50": 3.0,
+              "p75": 4.675,
+              "p90": 6.7,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -9276,7 +9276,7 @@
         {
           "date": "2027-01-06",
           "probabilities": {
-            "frost_any_hour": 0.56,
+            "frost_any_hour": 0.62,
             "precipitation_ge_1mm": 0.9,
             "snowfall_positive": 0.86
           },
@@ -9341,27 +9341,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.59,
-              "min": -8.2,
-              "max": 4.4,
-              "p10": -4.3,
-              "p25": -1.625,
-              "p50": -0.3,
-              "p75": 0.975,
-              "p90": 2.2,
+              "mean": -1.944,
+              "min": -11.7,
+              "max": 3.7,
+              "p10": -7.15,
+              "p25": -4.45,
+              "p50": -0.85,
+              "p75": 0.575,
+              "p90": 1.25,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 3.392,
-              "min": -0.5,
-              "max": 9.5,
-              "p10": 0.69,
-              "p25": 1.425,
-              "p50": 2.75,
-              "p75": 4.7,
-              "p90": 7.23,
+              "mean": 2.726,
+              "min": -3.4,
+              "max": 7.9,
+              "p10": -1.32,
+              "p25": 1.5,
+              "p50": 2.95,
+              "p75": 4.475,
+              "p90": 6.08,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -9414,7 +9414,7 @@
         {
           "date": "2027-01-07",
           "probabilities": {
-            "frost_any_hour": 0.52,
+            "frost_any_hour": 0.66,
             "precipitation_ge_1mm": 0.74,
             "snowfall_positive": 0.7
           },
@@ -9479,27 +9479,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.204,
-              "min": -7.5,
-              "max": 7.8,
+              "mean": -0.974,
+              "min": -12.7,
+              "max": 6.0,
               "p10": -4.31,
-              "p25": -2.325,
-              "p50": -0.35,
-              "p75": 1.8,
-              "p90": 4.61,
+              "p25": -2.575,
+              "p50": -0.95,
+              "p75": 0.725,
+              "p90": 4.32,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 3.776,
-              "min": -1.7,
-              "max": 11.7,
-              "p10": 0.38,
-              "p25": 1.35,
-              "p50": 2.85,
-              "p75": 6.35,
-              "p90": 9.41,
+              "mean": 3.618,
+              "min": -5.5,
+              "max": 12.2,
+              "p10": 0.1,
+              "p25": 1.125,
+              "p50": 2.45,
+              "p75": 6.4,
+              "p90": 7.87,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -9552,7 +9552,7 @@
         {
           "date": "2027-01-08",
           "probabilities": {
-            "frost_any_hour": 0.5,
+            "frost_any_hour": 0.52,
             "precipitation_ge_1mm": 0.776,
             "snowfall_positive": 0.6
           },
@@ -9617,27 +9617,27 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.082,
-              "min": -8.2,
-              "max": 8.1,
-              "p10": -4.52,
-              "p25": -2.15,
-              "p50": -0.1,
-              "p75": 1.85,
-              "p90": 4.47,
+              "mean": 0.056,
+              "min": -9.2,
+              "max": 9.0,
+              "p10": -4.09,
+              "p25": -2.575,
+              "p50": -0.15,
+              "p75": 2.8,
+              "p90": 5.14,
               "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
               "available_members": 50,
-              "mean": 4.858,
+              "mean": 4.648,
               "min": -1.9,
-              "max": 14.3,
-              "p10": 0.38,
-              "p25": 2.05,
-              "p50": 4.7,
-              "p75": 7.275,
-              "p90": 9.07,
+              "max": 13.2,
+              "p10": -0.34,
+              "p25": 1.7,
+              "p50": 3.75,
+              "p75": 8.05,
+              "p90": 9.62,
               "missing_members": 0
             },
             "precipitation_sum": {
@@ -9690,12 +9690,12 @@
         {
           "date": "2027-01-09",
           "probabilities": {
-            "frost_any_hour": null,
+            "frost_any_hour": 0.4,
             "precipitation_ge_1mm": null,
             "snowfall_positive": null
           },
           "available_members": {
-            "frost_any_hour": 0,
+            "frost_any_hour": 50,
             "precipitation_ge_1mm": 0,
             "snowfall_positive": 0
           },
@@ -9705,13 +9705,13 @@
             "full_calendar_day": true,
             "fields": {
               "temperature_2m": {
-                "complete_members": 0,
-                "partial_members": 50,
+                "complete_members": 50,
+                "partial_members": 0,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 14,
-                "maximum_valid_hours": 14,
-                "valid_value_fraction": 0.583
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
               },
               "precipitation": {
                 "complete_members": 0,
@@ -9754,29 +9754,29 @@
           "daily_distributions": {
             "temperature_2m_min": {
               "unit": "°C",
-              "available_members": 0,
-              "mean": null,
-              "min": null,
-              "max": null,
-              "p10": null,
-              "p25": null,
-              "p50": null,
-              "p75": null,
-              "p90": null,
-              "missing_members": 50
+              "available_members": 50,
+              "mean": 0.41,
+              "min": -9.0,
+              "max": 8.0,
+              "p10": -4.64,
+              "p25": -2.375,
+              "p50": 0.8,
+              "p75": 2.8,
+              "p90": 5.8,
+              "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
-              "available_members": 0,
-              "mean": null,
-              "min": null,
-              "max": null,
-              "p10": null,
-              "p25": null,
-              "p50": null,
-              "p75": null,
-              "p90": null,
-              "missing_members": 50
+              "available_members": 50,
+              "mean": 5.236,
+              "min": -1.6,
+              "max": 12.6,
+              "p10": -0.12,
+              "p25": 2.1,
+              "p50": 5.5,
+              "p75": 8.925,
+              "p90": 11.2,
+              "missing_members": 0
             },
             "precipitation_sum": {
               "unit": "mm",
@@ -9828,12 +9828,12 @@
         {
           "date": "2027-01-10",
           "probabilities": {
-            "frost_any_hour": null,
+            "frost_any_hour": 0.24,
             "precipitation_ge_1mm": null,
             "snowfall_positive": null
           },
           "available_members": {
-            "frost_any_hour": 0,
+            "frost_any_hour": 50,
             "precipitation_ge_1mm": 0,
             "snowfall_positive": 0
           },
@@ -9843,13 +9843,13 @@
             "full_calendar_day": false,
             "fields": {
               "temperature_2m": {
-                "complete_members": 0,
+                "complete_members": 50,
                 "partial_members": 0,
-                "empty_members": 50,
+                "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 0,
-                "maximum_valid_hours": 0,
-                "valid_value_fraction": 0.0
+                "minimum_valid_hours": 1,
+                "maximum_valid_hours": 1,
+                "valid_value_fraction": 1.0
               },
               "precipitation": {
                 "complete_members": 0,
@@ -9892,29 +9892,29 @@
           "daily_distributions": {
             "temperature_2m_min": {
               "unit": "°C",
-              "available_members": 0,
-              "mean": null,
-              "min": null,
-              "max": null,
-              "p10": null,
-              "p25": null,
-              "p50": null,
-              "p75": null,
-              "p90": null,
-              "missing_members": 50
+              "available_members": 50,
+              "mean": 2.198,
+              "min": -7.2,
+              "max": 9.7,
+              "p10": -2.77,
+              "p25": 0.225,
+              "p50": 2.15,
+              "p75": 5.075,
+              "p90": 7.72,
+              "missing_members": 0
             },
             "temperature_2m_max": {
               "unit": "°C",
-              "available_members": 0,
-              "mean": null,
-              "min": null,
-              "max": null,
-              "p10": null,
-              "p25": null,
-              "p50": null,
-              "p75": null,
-              "p90": null,
-              "missing_members": 50
+              "available_members": 50,
+              "mean": 2.198,
+              "min": -7.2,
+              "max": 9.7,
+              "p10": -2.77,
+              "p25": 0.225,
+              "p50": 2.15,
+              "p75": 5.075,
+              "p90": 7.72,
+              "missing_members": 0
             },
             "precipitation_sum": {
               "unit": "mm",
@@ -15411,7 +15411,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-25T18:00:00Z",
         "last_run_availability_utc": "2026-12-26T02:53:01Z",
-        "metadata_checked_at_utc": "2026-12-26T09:15:03.090749Z",
+        "metadata_checked_at_utc": "2026-12-26T09:47:15.320570Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ecmwf_ifs025_ensemble/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",

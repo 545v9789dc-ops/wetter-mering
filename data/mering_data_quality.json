@@ -1,32 +1,30 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-26T09:15:03.400935+00:00",
+  "checked_at_utc": "2026-12-26T09:47:15.684863+00:00",
   "status": "degraded",
   "critical_count": 0,
-  "warning_count": 4,
+  "warning_count": 2,
   "critical": [],
   "warnings": [
-    "ICON-D2: fallback in 7 parameters (7 hourly values; rain=1h, gusts=1h; 5 other fields); source run(s): 25.12. 21:00 UTC; oldest age 12.3h",
-    "ICON-EU: fallback in 6 parameters (6 hourly values; rain=1h, gusts=1h; 4 other fields); source run(s): 25.12. 18:00 UTC; oldest age 15.3h",
-    "GFS: fallback in 12 parameters (1867 hourly values; rain=1h; 11 other fields); source run(s): 25.12. 12:00 UTC; oldest age 21.3h",
-    "IFS: fallback in 7 parameters (24 hourly values; rain=4h, gusts=15h; 5 other fields); source run(s): 25.12. 12:00 UTC; oldest age 21.3h"
+    "ICON-EU: fallback in 7 parameters (7 hourly values; rain=1h, gusts=1h; 5 other fields); source run(s): 26.12. 00:00 UTC; oldest age 9.8h",
+    "UKMO: fallback in 1 parameters (168 hourly values; 1 other fields); source run(s): 26.12. 00:00 UTC; oldest age 9.8h"
   ],
   "sources": {
     "mering_models.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-26T09:09:45.262180+00:00",
+      "retrieved_at_utc": "2026-12-26T09:42:10.144223+00:00",
       "collection_status": "ok",
-      "age_hours": 0.09
+      "age_hours": 0.08
     },
     "mering_mosmix.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-26T09:14:54.943101+00:00",
+      "retrieved_at_utc": "2026-12-26T09:47:07.715723+00:00",
       "collection_status": "ok",
       "age_hours": 0.0
     },
     "mering_ensembles.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-26T09:14:56.603977+00:00",
+      "retrieved_at_utc": "2026-12-26T09:47:10.018565+00:00",
       "collection_status": null,
       "age_hours": 0.0
     }
@@ -36,13 +34,27 @@
       "status": "ok",
       "model_run_utc": "2026-12-26T06:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 3.25,
+      "run_age_hours": 3.79,
       "valid_hours_by_variable": {
         "temperature_2m": 49,
-        "precipitation": 49,
+        "precipitation": 48,
         "wind_speed_10m": 49,
-        "wind_gusts_10m": 49,
+        "wind_gusts_10m": 48,
         "pressure_msl": 49
+      },
+      "fallback_fields": []
+    },
+    "ICON-EU": {
+      "status": "ok",
+      "model_run_utc": "2026-12-26T06:00:00Z",
+      "age_limit_hours": 18,
+      "run_age_hours": 3.79,
+      "valid_hours_by_variable": {
+        "temperature_2m": 121,
+        "precipitation": 121,
+        "wind_speed_10m": 121,
+        "wind_gusts_10m": 121,
+        "pressure_msl": 121
       },
       "fallback_fields": [
         "precipitation",
@@ -54,32 +66,11 @@
         "wind_gusts_10m"
       ]
     },
-    "ICON-EU": {
-      "status": "ok",
-      "model_run_utc": "2026-12-26T00:00:00Z",
-      "age_limit_hours": 18,
-      "run_age_hours": 9.25,
-      "valid_hours_by_variable": {
-        "temperature_2m": 121,
-        "precipitation": 121,
-        "wind_speed_10m": 121,
-        "wind_gusts_10m": 121,
-        "pressure_msl": 121
-      },
-      "fallback_fields": [
-        "precipitation",
-        "snowfall",
-        "sunshine_duration",
-        "sunshine_duration_minutes",
-        "weather_code",
-        "wind_gusts_10m"
-      ]
-    },
     "AROME": {
       "status": "ok",
       "model_run_utc": "2026-12-26T03:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 6.25,
+      "run_age_hours": 6.79,
       "valid_hours_by_variable": {
         "temperature_2m": 52,
         "precipitation": 51,
@@ -93,56 +84,35 @@
       "status": "ok",
       "model_run_utc": "2026-12-26T00:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 9.25,
+      "run_age_hours": 9.79,
       "valid_hours_by_variable": {
         "temperature_2m": 384,
-        "precipitation": 384,
+        "precipitation": 383,
         "wind_speed_10m": 384,
         "wind_gusts_10m": 384,
         "pressure_msl": 384
       },
-      "fallback_fields": [
-        "boundary_layer_height",
-        "cloud_cover",
-        "cloud_cover_high",
-        "cloud_cover_low",
-        "cloud_cover_mid",
-        "precipitation",
-        "shortwave_radiation",
-        "snowfall",
-        "sunshine_duration",
-        "sunshine_duration_minutes",
-        "temperature_850hPa",
-        "weather_code"
-      ]
+      "fallback_fields": []
     },
     "IFS": {
       "status": "ok",
       "model_run_utc": "2026-12-26T00:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 9.25,
+      "run_age_hours": 9.79,
       "valid_hours_by_variable": {
         "temperature_2m": 361,
-        "precipitation": 361,
+        "precipitation": 357,
         "wind_speed_10m": 361,
-        "wind_gusts_10m": 309,
+        "wind_gusts_10m": 294,
         "pressure_msl": 361
       },
-      "fallback_fields": [
-        "precipitation",
-        "shortwave_radiation",
-        "snowfall",
-        "sunshine_duration",
-        "sunshine_duration_minutes",
-        "weather_code",
-        "wind_gusts_10m"
-      ]
+      "fallback_fields": []
     },
     "UKMO": {
       "status": "ok",
       "model_run_utc": "2026-12-26T00:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 9.25,
+      "run_age_hours": 9.79,
       "valid_hours_by_variable": {
         "temperature_2m": 168,
         "precipitation": 167,
@@ -150,7 +120,9 @@
         "wind_gusts_10m": 168,
         "pressure_msl": 168
       },
-      "fallback_fields": []
+      "fallback_fields": [
+        "temperature_850hPa"
+      ]
     }
   },
   "note": "Snapshot of existing validation rules; no historical change detection or DWD validation."
