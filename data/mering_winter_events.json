@@ -1,48 +1,12 @@
 {
-  "source_retrieved_at_utc": "2026-12-26T20:47:44.180323+00:00",
+  "source_retrieved_at_utc": "2026-12-27T03:56:56.907648+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
-      "value": 66.6,
+      "value": 63.0,
       "start_utc": "2026-12-28T08:00:00+00:00",
       "end_utc": "2026-12-28T09:00:00+00:00",
-      "complete_windows": 168,
-      "date": "2026-12-28",
-      "kind": "rolling_wind_gusts_kmh",
-      "window_hours": 1,
-      "screen_threshold": 60,
-      "supporting_models": [
-        "GFS"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-26T12:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
-    {
-      "value": 62.6,
-      "start_utc": "2026-12-28T08:00:00+00:00",
-      "end_utc": "2026-12-28T09:00:00+00:00",
-      "complete_windows": 112,
-      "date": "2026-12-28",
-      "kind": "rolling_wind_gusts_kmh",
-      "window_hours": 1,
-      "screen_threshold": 60,
-      "supporting_models": [
-        "ICON-EU"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2026-12-26T12:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
-    {
-      "value": 64.1,
-      "start_utc": "2026-12-28T09:00:00+00:00",
-      "end_utc": "2026-12-28T10:00:00+00:00",
-      "complete_windows": 46,
+      "complete_windows": 45,
       "date": "2026-12-28",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -51,7 +15,7 @@
         "ICON-D2"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-26T18:00:00Z",
+      "model_run_utc": "2026-12-27T00:00:00Z",
       "evidence_type": "rolling_screen",
       "fallback_metadata": {
         "status": "fallback",
@@ -62,8 +26,8 @@
         "sources": [
           {
             "source_model": "icon_d2",
-            "source_run_utc": "2026-12-26T15:00:00Z",
-            "source_age_hours": 5.8,
+            "source_run_utc": "2026-12-26T18:00:00Z",
+            "source_age_hours": 9.95,
             "origin": "previous_json",
             "recovered_hours": 1
           }
@@ -84,13 +48,20 @@
       "weather_codes": [
         51
       ],
-      "fallback_fields": [],
+      "fallback_fields": [
+        "precipitation",
+        "snowfall",
+        "temperature_2m",
+        "weather_code",
+        "wet_bulb_temperature_2m",
+        "wind_gusts_10m"
+      ],
       "date": "2027-01-01",
       "supporting_models": [
         "UKMO"
       ],
       "supporting_model_count": 1,
-      "model_run_utc": "2026-12-26T12:00:00Z",
+      "model_run_utc": "2026-12-26T18:00:00Z",
       "evidence_type": "hourly_screen",
       "confidence_note": "Road temperature unknown; not an official warning"
     },
@@ -110,6 +81,24 @@
       "agreement_fraction": 0.5,
       "evidence_type": "daily_screen",
       "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "value": 69.8,
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "end_utc": "2027-01-02T21:00:00+00:00",
+      "complete_windows": 168,
+      "date": "2027-01-02",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "GFS"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-26T18:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": null,
+      "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
       "date": "2027-01-03",
@@ -198,23 +187,6 @@
     },
     {
       "date": "2027-01-06",
-      "kind": "heavy_precipitation",
-      "description": "At least 10 mm daily precipitation",
-      "supporting_models": [
-        "GFS"
-      ],
-      "available_models": [
-        "GFS",
-        "IFS"
-      ],
-      "supporting_model_count": 1,
-      "available_model_count": 2,
-      "agreement_fraction": 0.5,
-      "evidence_type": "daily_screen",
-      "confidence_note": "Model agreement is not a calibrated probability"
-    },
-    {
-      "date": "2027-01-06",
       "kind": "snow_cover",
       "description": "At least 2 cm forecast snow cover",
       "supporting_models": [
@@ -236,6 +208,23 @@
       "description": "At least 10 mm daily precipitation",
       "supporting_models": [
         "IFS"
+      ],
+      "available_models": [
+        "GFS",
+        "IFS"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 2,
+      "agreement_fraction": 0.5,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "heavy_precipitation",
+      "description": "At least 10 mm daily precipitation",
+      "supporting_models": [
+        "GFS"
       ],
       "available_models": [
         "GFS",
