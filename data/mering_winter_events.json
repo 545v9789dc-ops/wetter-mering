@@ -1,12 +1,12 @@
 {
-  "source_retrieved_at_utc": "2026-12-28T18:53:23.206201+00:00",
+  "source_retrieved_at_utc": "2026-12-28T19:29:25.918384+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
       "value": 31.23,
       "start_utc": "2027-01-01T12:00:00+00:00",
       "end_utc": "2027-01-02T12:00:00+00:00",
-      "complete_windows": 91,
+      "complete_windows": 90,
       "date": "2027-01-01",
       "kind": "rolling_precipitation_mm",
       "window_hours": 24,
@@ -17,29 +17,32 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-28T12:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-28T06:00:00Z",
-            "source_age_hours": 12.89,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "value": 74.9,
+      "start_utc": "2027-01-01T23:00:00+00:00",
+      "end_utc": "2027-01-02T00:00:00+00:00",
+      "complete_windows": 160,
+      "date": "2027-01-02",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "UKMO"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2026-12-28T12:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
       "value": 26.22,
       "start_utc": "2027-01-02T00:00:00+00:00",
       "end_utc": "2027-01-02T12:00:00+00:00",
-      "complete_windows": 103,
+      "complete_windows": 102,
       "date": "2027-01-02",
       "kind": "rolling_precipitation_mm",
       "window_hours": 12,
@@ -50,29 +53,14 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-28T12:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-28T06:00:00Z",
-            "source_age_hours": 12.89,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
       "value": 15.81,
       "start_utc": "2027-01-02T03:00:00+00:00",
       "end_utc": "2027-01-02T09:00:00+00:00",
-      "complete_windows": 109,
+      "complete_windows": 108,
       "date": "2027-01-02",
       "kind": "rolling_precipitation_mm",
       "window_hours": 6,
@@ -83,22 +71,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2026-12-28T12:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "icon_eu",
-            "source_run_utc": "2026-12-28T06:00:00Z",
-            "source_age_hours": 12.89,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
@@ -502,9 +475,9 @@
         "sources": [
           {
             "source_model": "gfs_seamless",
-            "source_run_utc": "2026-12-28T06:00:00Z",
-            "source_age_hours": 12.89,
-            "origin": "previous_json",
+            "source_run_utc": "2026-12-28T06:00:00+00:00",
+            "source_age_hours": 13.49,
+            "origin": "explicit_older_run",
             "recovered_hours": 378
           }
         ]
