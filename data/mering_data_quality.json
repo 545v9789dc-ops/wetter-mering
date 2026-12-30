@@ -1,30 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-30T19:38:09.674758+00:00",
-  "status": "degraded",
+  "checked_at_utc": "2026-12-30T20:12:44.217840+00:00",
+  "status": "ok",
   "critical_count": 0,
-  "warning_count": 2,
+  "warning_count": 0,
   "critical": [],
-  "warnings": [
-    "ICON-D2: fallback in 10 parameters (190 hourly values; rain=1h, gusts=1h; 8 other fields); source run(s): 30.12. 15:00 UTC; oldest age 4.6h",
-    "AROME: fallback in 10 parameters (10 hourly values; rain=1h, gusts=1h; 8 other fields); source run(s): 30.12. 12:00 UTC; oldest age 7.6h"
-  ],
+  "warnings": [],
   "sources": {
     "mering_models.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-30T19:33:55.429735+00:00",
+      "retrieved_at_utc": "2026-12-30T20:11:46.663638+00:00",
       "collection_status": "ok",
-      "age_hours": 0.07
+      "age_hours": 0.02
     },
     "mering_mosmix.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-30T19:38:03.969863+00:00",
+      "retrieved_at_utc": "2026-12-30T20:12:37.814635+00:00",
       "collection_status": "ok",
       "age_hours": 0.0
     },
     "mering_ensembles.json": {
       "readable": true,
-      "retrieved_at_utc": "2026-12-30T19:38:05.175291+00:00",
+      "retrieved_at_utc": "2026-12-30T20:12:39.460975+00:00",
       "collection_status": null,
       "age_hours": 0.0
     }
@@ -34,32 +31,21 @@
       "status": "ok",
       "model_run_utc": "2026-12-30T18:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 1.64,
+      "run_age_hours": 2.21,
       "valid_hours_by_variable": {
         "temperature_2m": 49,
-        "precipitation": 49,
+        "precipitation": 48,
         "wind_speed_10m": 49,
-        "wind_gusts_10m": 49,
+        "wind_gusts_10m": 48,
         "pressure_msl": 49
       },
-      "fallback_fields": [
-        "cloud_cover_high",
-        "cloud_cover_mid",
-        "precipitation",
-        "shortwave_radiation",
-        "snowfall",
-        "sunshine_duration",
-        "sunshine_duration_minutes",
-        "temperature_850hPa",
-        "weather_code",
-        "wind_gusts_10m"
-      ]
+      "fallback_fields": []
     },
     "ICON-EU": {
       "status": "ok",
       "model_run_utc": "2026-12-30T12:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 7.64,
+      "run_age_hours": 8.21,
       "valid_hours_by_variable": {
         "temperature_2m": 121,
         "precipitation": 120,
@@ -73,32 +59,21 @@
       "status": "ok",
       "model_run_utc": "2026-12-30T15:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 4.64,
+      "run_age_hours": 5.21,
       "valid_hours_by_variable": {
         "temperature_2m": 52,
-        "precipitation": 52,
+        "precipitation": 51,
         "wind_speed_10m": 52,
-        "wind_gusts_10m": 52,
+        "wind_gusts_10m": 51,
         "pressure_msl": 52
       },
-      "fallback_fields": [
-        "cloud_cover",
-        "cloud_cover_high",
-        "cloud_cover_low",
-        "cloud_cover_mid",
-        "precipitation",
-        "snowfall",
-        "sunshine_duration",
-        "sunshine_duration_minutes",
-        "weather_code",
-        "wind_gusts_10m"
-      ]
+      "fallback_fields": []
     },
     "GFS": {
       "status": "ok",
       "model_run_utc": "2026-12-30T12:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 7.64,
+      "run_age_hours": 8.21,
       "valid_hours_by_variable": {
         "temperature_2m": 384,
         "precipitation": 383,
@@ -112,7 +87,7 @@
       "status": "ok",
       "model_run_utc": "2026-12-30T06:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 13.64,
+      "run_age_hours": 14.21,
       "valid_hours_by_variable": {
         "temperature_2m": 145,
         "precipitation": 144,
@@ -126,7 +101,7 @@
       "status": "ok",
       "model_run_utc": "2026-12-30T06:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 13.64,
+      "run_age_hours": 14.21,
       "valid_hours_by_variable": {
         "temperature_2m": 61,
         "precipitation": 60,
