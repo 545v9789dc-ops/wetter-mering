@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2027-01-01T14:20:45.823864+00:00",
+  "checked_at_utc": "2027-01-01T15:01:22.330002+00:00",
   "status": "ok",
   "critical_count": 0,
   "warning_count": 0,
@@ -9,19 +9,19 @@
   "sources": {
     "mering_models.json": {
       "readable": true,
-      "retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "collection_status": "ok",
       "age_hours": 0.03
     },
     "mering_mosmix.json": {
       "readable": true,
-      "retrieved_at_utc": "2027-01-01T14:20:36.475316+00:00",
+      "retrieved_at_utc": "2027-01-01T15:01:11.927912+00:00",
       "collection_status": "ok",
       "age_hours": 0.0
     },
     "mering_ensembles.json": {
       "readable": true,
-      "retrieved_at_utc": "2027-01-01T14:20:38.635265+00:00",
+      "retrieved_at_utc": "2027-01-01T15:01:15.053677+00:00",
       "collection_status": null,
       "age_hours": 0.0
     }
@@ -31,7 +31,7 @@
       "status": "ok",
       "model_run_utc": "2027-01-01T12:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 2.35,
+      "run_age_hours": 3.02,
       "valid_hours_by_variable": {
         "temperature_2m": 49,
         "precipitation": 48,
@@ -45,7 +45,7 @@
       "status": "ok",
       "model_run_utc": "2027-01-01T06:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 8.35,
+      "run_age_hours": 9.02,
       "valid_hours_by_variable": {
         "temperature_2m": 121,
         "precipitation": 120,
@@ -59,7 +59,7 @@
       "status": "ok",
       "model_run_utc": "2027-01-01T09:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 5.35,
+      "run_age_hours": 6.02,
       "valid_hours_by_variable": {
         "temperature_2m": 52,
         "precipitation": 51,
@@ -73,7 +73,7 @@
       "status": "ok",
       "model_run_utc": "2027-01-01T06:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 8.35,
+      "run_age_hours": 9.02,
       "valid_hours_by_variable": {
         "temperature_2m": 384,
         "precipitation": 383,
@@ -87,7 +87,7 @@
       "status": "ok",
       "model_run_utc": "2027-01-01T06:00:00Z",
       "age_limit_hours": 24,
-      "run_age_hours": 8.35,
+      "run_age_hours": 9.02,
       "valid_hours_by_variable": {
         "temperature_2m": 145,
         "precipitation": 144,
@@ -101,7 +101,7 @@
       "status": "ok",
       "model_run_utc": "2027-01-01T06:00:00Z",
       "age_limit_hours": 18,
-      "run_age_hours": 8.35,
+      "run_age_hours": 9.02,
       "valid_hours_by_variable": {
         "temperature_2m": 61,
         "precipitation": 60,

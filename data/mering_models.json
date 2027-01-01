@@ -7,12 +7,12 @@
     "longitude": 10.9846,
     "reference_elevation_m": 510
   },
-  "retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+  "retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
   "source_type": "Open-Meteo explicit single runs; GRIB not independently verified",
   "models": {
     "ICON-D2": {
       "status": "ok",
-      "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "grid_distance_km": 1.218,
       "model_run_utc": "2027-01-01T12:00:00Z",
       "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -1787,7 +1787,7 @@
         "valid_future_hours": 46,
         "missing_temperature_hours": 23
       },
-      "run_age_hours": 2.32,
+      "run_age_hours": 3.0,
       "data_age_hours": 0.0,
       "daily_timezone": "Europe/Berlin",
       "daily": [
@@ -2341,7 +2341,7 @@
     },
     "ICON-EU": {
       "status": "ok",
-      "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "grid_distance_km": 3.726,
       "model_run_utc": "2027-01-01T06:00:00Z",
       "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -6325,7 +6325,7 @@
         "valid_future_hours": 112,
         "missing_temperature_hours": 47
       },
-      "run_age_hours": 8.32,
+      "run_age_hours": 9.0,
       "data_age_hours": 0.0,
       "daily_timezone": "Europe/Berlin",
       "daily": [
@@ -7136,7 +7136,7 @@
     },
     "AROME": {
       "status": "ok",
-      "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "grid_distance_km": 1.264,
       "model_run_utc": "2027-01-01T09:00:00Z",
       "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -8684,7 +8684,7 @@
         "valid_future_hours": 46,
         "missing_temperature_hours": 20
       },
-      "run_age_hours": 5.32,
+      "run_age_hours": 6.0,
       "data_age_hours": 0.0,
       "daily_timezone": "Europe/Berlin",
       "daily": [
@@ -9196,7 +9196,7 @@
     },
     "GFS": {
       "status": "ok",
-      "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "grid_distance_km": 6.899,
       "model_run_utc": "2027-01-01T06:00:00Z",
       "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -18535,7 +18535,7 @@
         "valid_future_hours": 375,
         "missing_temperature_hours": 0
       },
-      "run_age_hours": 8.32,
+      "run_age_hours": 9.0,
       "data_age_hours": 0.0,
       "daily_timezone": "Europe/Berlin",
       "daily": [
@@ -19680,7 +19680,7 @@
     },
     "IFS": {
       "status": "ok",
-      "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "grid_distance_km": 2.076,
       "model_run_utc": "2027-01-01T06:00:00Z",
       "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -27855,7 +27855,7 @@
         "valid_future_hours": 136,
         "missing_temperature_hours": 239
       },
-      "run_age_hours": 8.32,
+      "run_age_hours": 9.0,
       "data_age_hours": 0.0,
       "daily_timezone": "Europe/Berlin",
       "daily": [
@@ -28321,7 +28321,7 @@
       ],
       "extended_forecast": {
         "status": "ok",
-        "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+        "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
         "grid_distance_km": 2.076,
         "model_run_utc": "2027-01-01T00:00:00Z",
         "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -30676,7 +30676,7 @@
           "valid_future_hours": 346,
           "missing_temperature_hours": 23
         },
-        "run_age_hours": 14.32,
+        "run_age_hours": 15.0,
         "data_age_hours": 0.0,
         "daily_timezone": "Europe/Berlin",
         "daily": [
@@ -31773,7 +31773,7 @@
     },
     "UKMO": {
       "status": "ok",
-      "data_retrieved_at_utc": "2027-01-01T14:19:13.761054+00:00",
+      "data_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
       "grid_distance_km": 2.099,
       "model_run_utc": "2027-01-01T06:00:00Z",
       "run_verification": "Single Runs API returned usable data for explicitly requested run; original GRIB not independently checked",
@@ -35413,7 +35413,7 @@
         "valid_future_hours": 52,
         "missing_temperature_hours": 107
       },
-      "run_age_hours": 8.32,
+      "run_age_hours": 9.0,
       "data_age_hours": 0.0,
       "daily_timezone": "Europe/Berlin",
       "daily": [
