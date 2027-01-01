@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2027-01-01T10:15:06.562197+00:00",
+  "retrieved_at_utc": "2027-01-01T10:58:49.065446+00:00",
   "source": "Open-Meteo Ensemble API",
   "models": {
     "GFS-ENS": {
@@ -7693,7 +7693,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2027-01-01T00:00:00Z",
         "last_run_availability_utc": "2027-01-01T05:49:32Z",
-        "metadata_checked_at_utc": "2027-01-01T10:15:08.522328Z",
+        "metadata_checked_at_utc": "2027-01-01T10:58:52.086412Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ncep_gefs025/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
@@ -7759,12 +7759,12 @@
           "date": "2027-01-01",
           "probabilities": {
             "frost_any_hour": 0.0,
-            "precipitation_ge_1mm": 0.958,
+            "precipitation_ge_1mm": 0.978,
             "snowfall_positive": 1.0
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 48,
+            "precipitation_ge_1mm": 46,
             "snowfall_positive": 50
           },
           "data_quality": {
@@ -7782,13 +7782,13 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 48,
-                "partial_members": 2,
+                "complete_members": 46,
+                "partial_members": 4,
                 "empty_members": 0,
                 "missing_field_members": 0,
                 "minimum_valid_hours": 20,
                 "maximum_valid_hours": 23,
-                "valid_value_fraction": 0.995
+                "valid_value_fraction": 0.99
               },
               "snowfall": {
                 "complete_members": 50,
@@ -7848,37 +7848,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 48,
-              "mean": 2.964,
-              "min": 0.79,
-              "max": 5.83,
-              "p10": 1.338,
-              "p25": 1.998,
-              "p50": 2.845,
-              "p75": 3.902,
-              "p90": 4.718,
-              "missing_members": 2
+              "available_members": 46,
+              "mean": 3.25,
+              "min": 0.8600000000000001,
+              "max": 8.1,
+              "p10": 1.53,
+              "p25": 2.115,
+              "p50": 2.84,
+              "p75": 4.335,
+              "p90": 5.12,
+              "missing_members": 4
             }
           },
           "precipitation_threshold_probabilities": {
             "0.1": 1.0,
-            "1": 0.958,
-            "5": 0.083,
+            "1": 0.978,
+            "5": 0.109,
             "10": 0.0,
             "20": 0.0
           },
-          "precipitation_threshold_available_members": 48,
+          "precipitation_threshold_available_members": 46,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 74.074,
-            "min": 50.0,
-            "max": 100.8,
-            "p10": 57.2,
-            "p25": 65.375,
-            "p50": 74.9,
-            "p75": 82.625,
-            "p90": 90.43
+            "mean": 68.658,
+            "min": 48.6,
+            "max": 103.3,
+            "p10": 54.29,
+            "p25": 61.375,
+            "p50": 68.9,
+            "p75": 75.9,
+            "p90": 80.59
           },
           "snow_depth_max": {
             "unit": "m",
@@ -7897,12 +7897,12 @@
           "date": "2027-01-02",
           "probabilities": {
             "frost_any_hour": 1.0,
-            "precipitation_ge_1mm": 0.438,
-            "snowfall_positive": 0.86
+            "precipitation_ge_1mm": 0.739,
+            "snowfall_positive": 0.96
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 48,
+            "precipitation_ge_1mm": 46,
             "snowfall_positive": 50
           },
           "data_quality": {
@@ -7920,13 +7920,13 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 48,
-                "partial_members": 2,
+                "complete_members": 46,
+                "partial_members": 4,
                 "empty_members": 0,
                 "missing_field_members": 0,
                 "minimum_valid_hours": 21,
                 "maximum_valid_hours": 24,
-                "valid_value_fraction": 0.995
+                "valid_value_fraction": 0.992
               },
               "snowfall": {
                 "complete_members": 50,
@@ -7986,37 +7986,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 48,
-              "mean": 1.105,
-              "min": 0.0,
-              "max": 3.64,
-              "p10": 0.09,
-              "p25": 0.433,
-              "p50": 0.96,
-              "p75": 1.515,
-              "p90": 2.169,
-              "missing_members": 2
+              "available_members": 46,
+              "mean": 1.73,
+              "min": 0.21000000000000002,
+              "max": 4.01,
+              "p10": 0.695,
+              "p25": 0.975,
+              "p50": 1.535,
+              "p75": 2.127,
+              "p90": 3.345,
+              "missing_members": 4
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.875,
-            "1": 0.438,
+            "0.1": 1.0,
+            "1": 0.739,
             "5": 0.0,
             "10": 0.0,
             "20": 0.0
           },
-          "precipitation_threshold_available_members": 48,
+          "precipitation_threshold_available_members": 46,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 81.796,
-            "min": 65.2,
-            "max": 100.4,
-            "p10": 68.76,
-            "p25": 74.15,
-            "p50": 82.25,
-            "p75": 88.025,
-            "p90": 95.47
+            "mean": 83.442,
+            "min": 69.5,
+            "max": 103.7,
+            "p10": 73.94,
+            "p25": 76.875,
+            "p50": 83.55,
+            "p75": 88.825,
+            "p90": 92.5
           },
           "snow_depth_max": {
             "unit": "m",
@@ -8035,8 +8035,8 @@
           "date": "2027-01-03",
           "probabilities": {
             "frost_any_hour": 1.0,
-            "precipitation_ge_1mm": 0.633,
-            "snowfall_positive": 0.98
+            "precipitation_ge_1mm": 0.653,
+            "snowfall_positive": 1.0
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -8062,7 +8062,7 @@
                 "partial_members": 1,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 21,
+                "minimum_valid_hours": 22,
                 "maximum_valid_hours": 24,
                 "valid_value_fraction": 0.998
               },
@@ -8125,20 +8125,20 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 49,
-              "mean": 1.469,
-              "min": 0.0,
-              "max": 4.38,
-              "p10": 0.382,
-              "p25": 0.81,
-              "p50": 1.37,
-              "p75": 1.99,
-              "p90": 2.58,
+              "mean": 1.365,
+              "min": 0.21000000000000002,
+              "max": 3.3200000000000003,
+              "p10": 0.582,
+              "p25": 0.87,
+              "p50": 1.2,
+              "p75": 1.8,
+              "p90": 2.252,
               "missing_members": 1
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.98,
-            "1": 0.633,
+            "0.1": 1.0,
+            "1": 0.653,
             "5": 0.0,
             "10": 0.0,
             "20": 0.0
@@ -8147,14 +8147,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 33.392,
-            "min": 23.0,
-            "max": 45.7,
-            "p10": 27.36,
-            "p25": 29.5,
-            "p50": 33.5,
-            "p75": 36.525,
-            "p90": 40.52
+            "mean": 34.28,
+            "min": 19.8,
+            "max": 49.3,
+            "p10": 27.67,
+            "p25": 31.075,
+            "p50": 34.2,
+            "p75": 38.2,
+            "p90": 40.03
           },
           "snow_depth_max": {
             "unit": "m",
@@ -8173,8 +8173,8 @@
           "date": "2027-01-04",
           "probabilities": {
             "frost_any_hour": 1.0,
-            "precipitation_ge_1mm": 0.188,
-            "snowfall_positive": 0.82
+            "precipitation_ge_1mm": 0.125,
+            "snowfall_positive": 0.78
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -8263,20 +8263,20 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 48,
-              "mean": 0.548,
+              "mean": 0.432,
               "min": 0.0,
-              "max": 2.9400000000000004,
+              "max": 3.46,
               "p10": 0.0,
-              "p25": 0.128,
-              "p50": 0.35,
-              "p75": 0.73,
-              "p90": 1.483,
+              "p25": 0.085,
+              "p50": 0.155,
+              "p75": 0.522,
+              "p90": 1.126,
               "missing_members": 2
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.75,
-            "1": 0.188,
+            "0.1": 0.667,
+            "1": 0.125,
             "5": 0.0,
             "10": 0.0,
             "20": 0.0
@@ -8285,14 +8285,14 @@
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 30.75,
-            "min": 20.2,
-            "max": 52.2,
-            "p10": 24.07,
-            "p25": 27.0,
-            "p50": 30.8,
-            "p75": 34.6,
-            "p90": 36.43
+            "mean": 29.138,
+            "min": 18.0,
+            "max": 50.4,
+            "p10": 21.56,
+            "p25": 24.2,
+            "p50": 28.1,
+            "p75": 33.5,
+            "p90": 36.54
           },
           "snow_depth_max": {
             "unit": "m",
@@ -8311,12 +8311,12 @@
           "date": "2027-01-05",
           "probabilities": {
             "frost_any_hour": 1.0,
-            "precipitation_ge_1mm": 0.122,
-            "snowfall_positive": 0.58
+            "precipitation_ge_1mm": 0.333,
+            "snowfall_positive": 0.68
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 49,
+            "precipitation_ge_1mm": 48,
             "snowfall_positive": 50
           },
           "data_quality": {
@@ -8334,13 +8334,13 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 49,
-                "partial_members": 1,
+                "complete_members": 48,
+                "partial_members": 2,
                 "empty_members": 0,
                 "missing_field_members": 0,
                 "minimum_valid_hours": 21,
                 "maximum_valid_hours": 24,
-                "valid_value_fraction": 0.998
+                "valid_value_fraction": 0.995
               },
               "snowfall": {
                 "complete_members": 50,
@@ -8400,26 +8400,26 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 49,
-              "mean": 0.458,
+              "available_members": 48,
+              "mean": 1.031,
               "min": 0.0,
-              "max": 3.99,
+              "max": 8.18,
               "p10": 0.0,
-              "p25": 0.0,
-              "p50": 0.21,
-              "p75": 0.51,
-              "p90": 1.124,
-              "missing_members": 1
+              "p25": 0.053,
+              "p50": 0.37,
+              "p75": 1.388,
+              "p90": 2.588,
+              "missing_members": 2
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.612,
-            "1": 0.122,
-            "5": 0.0,
+            "0.1": 0.667,
+            "1": 0.333,
+            "5": 0.042,
             "10": 0.0,
             "20": 0.0
           },
-          "precipitation_threshold_available_members": 49,
+          "precipitation_threshold_available_members": 48,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
@@ -8449,8 +8449,8 @@
           "date": "2027-01-06",
           "probabilities": {
             "frost_any_hour": 0.66,
-            "precipitation_ge_1mm": 0.74,
-            "snowfall_positive": 0.5
+            "precipitation_ge_1mm": 0.78,
+            "snowfall_positive": 0.52
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -8539,23 +8539,23 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 50,
-              "mean": 3.66,
+              "mean": 4.259,
               "min": 0.0,
-              "max": 12.02,
-              "p10": 0.499,
-              "p25": 0.968,
-              "p50": 2.59,
-              "p75": 6.652,
-              "p90": 8.329,
+              "max": 24.02,
+              "p10": 0.21,
+              "p25": 1.253,
+              "p50": 3.245,
+              "p75": 6.035,
+              "p90": 8.74,
               "missing_members": 0
             }
           },
           "precipitation_threshold_probabilities": {
             "0.1": 0.94,
-            "1": 0.74,
+            "1": 0.78,
             "5": 0.34,
-            "10": 0.04,
-            "20": 0.0
+            "10": 0.08,
+            "20": 0.02
           },
           "precipitation_threshold_available_members": 50,
           "wind_gusts_10m_max": {
@@ -8587,8 +8587,8 @@
           "date": "2027-01-07",
           "probabilities": {
             "frost_any_hour": 0.02,
-            "precipitation_ge_1mm": 0.94,
-            "snowfall_positive": 0.42
+            "precipitation_ge_1mm": 0.96,
+            "snowfall_positive": 0.24
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -8677,36 +8677,36 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 50,
-              "mean": 9.925,
-              "min": 0.18,
-              "max": 27.639999999999997,
-              "p10": 1.608,
-              "p25": 4.51,
-              "p50": 8.24,
-              "p75": 13.47,
-              "p90": 20.478,
+              "mean": 11.061,
+              "min": 0.0,
+              "max": 32.14,
+              "p10": 2.936,
+              "p25": 6.245,
+              "p50": 8.61,
+              "p75": 14.67,
+              "p90": 21.516,
               "missing_members": 0
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 1.0,
-            "1": 0.94,
-            "5": 0.72,
-            "10": 0.34,
-            "20": 0.14
+            "0.1": 0.98,
+            "1": 0.96,
+            "5": 0.78,
+            "10": 0.42,
+            "20": 0.12
           },
           "precipitation_threshold_available_members": 50,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 58.348,
-            "min": 23.8,
-            "max": 83.9,
-            "p10": 45.56,
-            "p25": 49.775,
-            "p50": 57.45,
-            "p75": 67.025,
-            "p90": 75.11
+            "mean": 63.03,
+            "min": 43.2,
+            "max": 80.3,
+            "p10": 52.02,
+            "p25": 56.275,
+            "p50": 61.0,
+            "p75": 69.4,
+            "p90": 77.08
           },
           "snow_depth_max": {
             "unit": "m",
@@ -8725,8 +8725,8 @@
           "date": "2027-01-08",
           "probabilities": {
             "frost_any_hour": 0.46,
-            "precipitation_ge_1mm": 0.9,
-            "snowfall_positive": 0.66
+            "precipitation_ge_1mm": 0.94,
+            "snowfall_positive": 0.7
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -8815,36 +8815,36 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 50,
-              "mean": 8.098,
-              "min": 0.06,
-              "max": 38.74,
-              "p10": 1.196,
-              "p25": 3.05,
-              "p50": 6.59,
-              "p75": 11.645,
-              "p90": 16.334,
+              "mean": 10.06,
+              "min": 0.0,
+              "max": 23.900000000000002,
+              "p10": 2.298,
+              "p25": 5.5,
+              "p50": 9.52,
+              "p75": 14.455,
+              "p90": 19.852,
               "missing_members": 0
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.98,
-            "1": 0.9,
-            "5": 0.62,
-            "10": 0.3,
-            "20": 0.02
+            "0.1": 0.94,
+            "1": 0.94,
+            "5": 0.76,
+            "10": 0.48,
+            "20": 0.1
           },
           "precipitation_threshold_available_members": 50,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 57.968,
-            "min": 21.6,
-            "max": 95.8,
-            "p10": 40.37,
-            "p25": 50.1,
-            "p50": 57.8,
-            "p75": 67.325,
-            "p90": 75.92
+            "mean": 60.726,
+            "min": 23.0,
+            "max": 92.5,
+            "p10": 45.77,
+            "p25": 53.0,
+            "p50": 58.0,
+            "p75": 70.45,
+            "p90": 80.33
           },
           "snow_depth_max": {
             "unit": "m",
@@ -8863,8 +8863,146 @@
           "date": "2027-01-09",
           "probabilities": {
             "frost_any_hour": 0.72,
-            "precipitation_ge_1mm": 0.816,
-            "snowfall_positive": 0.68
+            "precipitation_ge_1mm": 0.72,
+            "snowfall_positive": 0.82
+          },
+          "available_members": {
+            "frost_any_hour": 50,
+            "precipitation_ge_1mm": 50,
+            "snowfall_positive": 50
+          },
+          "data_quality": {
+            "expected_hours": 24,
+            "calendar_day_hours": 24,
+            "full_calendar_day": true,
+            "fields": {
+              "temperature_2m": {
+                "complete_members": 50,
+                "partial_members": 0,
+                "empty_members": 0,
+                "missing_field_members": 0,
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
+              },
+              "precipitation": {
+                "complete_members": 50,
+                "partial_members": 0,
+                "empty_members": 0,
+                "missing_field_members": 0,
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
+              },
+              "snowfall": {
+                "complete_members": 50,
+                "partial_members": 0,
+                "empty_members": 0,
+                "missing_field_members": 0,
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
+              },
+              "wind_gusts_10m": {
+                "complete_members": 50,
+                "partial_members": 0,
+                "empty_members": 0,
+                "missing_field_members": 0,
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
+              },
+              "snow_depth": {
+                "complete_members": 50,
+                "partial_members": 0,
+                "empty_members": 0,
+                "missing_field_members": 0,
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
+              }
+            }
+          },
+          "daily_distributions": {
+            "temperature_2m_min": {
+              "unit": "°C",
+              "available_members": 50,
+              "mean": -0.544,
+              "min": -3.9,
+              "max": 5.7,
+              "p10": -2.62,
+              "p25": -1.875,
+              "p50": -0.85,
+              "p75": 0.15,
+              "p90": 1.81,
+              "missing_members": 0
+            },
+            "temperature_2m_max": {
+              "unit": "°C",
+              "available_members": 50,
+              "mean": 2.582,
+              "min": -1.9,
+              "max": 8.7,
+              "p10": -0.11,
+              "p25": 0.4,
+              "p50": 1.75,
+              "p75": 4.375,
+              "p90": 7.23,
+              "missing_members": 0
+            },
+            "precipitation_sum": {
+              "unit": "mm",
+              "available_members": 50,
+              "mean": 3.368,
+              "min": 0.0,
+              "max": 13.06,
+              "p10": 0.362,
+              "p25": 0.935,
+              "p50": 2.64,
+              "p75": 4.28,
+              "p90": 7.096,
+              "missing_members": 0
+            }
+          },
+          "precipitation_threshold_probabilities": {
+            "0.1": 0.96,
+            "1": 0.72,
+            "5": 0.22,
+            "10": 0.06,
+            "20": 0.0
+          },
+          "precipitation_threshold_available_members": 50,
+          "wind_gusts_10m_max": {
+            "unit": "km/h",
+            "available_members": 50,
+            "mean": 53.376,
+            "min": 22.3,
+            "max": 76.7,
+            "p10": 42.55,
+            "p25": 46.975,
+            "p50": 53.8,
+            "p75": 59.25,
+            "p90": 65.23
+          },
+          "snow_depth_max": {
+            "unit": "m",
+            "available_members": 50,
+            "mean": 0.019,
+            "min": 0.0,
+            "max": 0.12,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.02,
+            "p75": 0.02,
+            "p90": 0.05
+          }
+        },
+        {
+          "date": "2027-01-10",
+          "probabilities": {
+            "frost_any_hour": 0.78,
+            "precipitation_ge_1mm": 0.592,
+            "snowfall_positive": 0.72
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -8927,144 +9065,6 @@
             "temperature_2m_min": {
               "unit": "°C",
               "available_members": 50,
-              "mean": -0.544,
-              "min": -3.9,
-              "max": 5.7,
-              "p10": -2.62,
-              "p25": -1.875,
-              "p50": -0.85,
-              "p75": 0.15,
-              "p90": 1.81,
-              "missing_members": 0
-            },
-            "temperature_2m_max": {
-              "unit": "°C",
-              "available_members": 50,
-              "mean": 2.582,
-              "min": -1.9,
-              "max": 8.7,
-              "p10": -0.11,
-              "p25": 0.4,
-              "p50": 1.75,
-              "p75": 4.375,
-              "p90": 7.23,
-              "missing_members": 0
-            },
-            "precipitation_sum": {
-              "unit": "mm",
-              "available_members": 49,
-              "mean": 5.17,
-              "min": 0.0,
-              "max": 28.04,
-              "p10": 0.196,
-              "p25": 1.8,
-              "p50": 3.76,
-              "p75": 5.92,
-              "p90": 10.928,
-              "missing_members": 1
-            }
-          },
-          "precipitation_threshold_probabilities": {
-            "0.1": 0.918,
-            "1": 0.816,
-            "5": 0.408,
-            "10": 0.122,
-            "20": 0.061
-          },
-          "precipitation_threshold_available_members": 49,
-          "wind_gusts_10m_max": {
-            "unit": "km/h",
-            "available_members": 50,
-            "mean": 50.774,
-            "min": 18.4,
-            "max": 74.5,
-            "p10": 34.52,
-            "p25": 42.575,
-            "p50": 51.85,
-            "p75": 60.875,
-            "p90": 67.14
-          },
-          "snow_depth_max": {
-            "unit": "m",
-            "available_members": 50,
-            "mean": 0.019,
-            "min": 0.0,
-            "max": 0.12,
-            "p10": 0.0,
-            "p25": 0.0,
-            "p50": 0.02,
-            "p75": 0.02,
-            "p90": 0.05
-          }
-        },
-        {
-          "date": "2027-01-10",
-          "probabilities": {
-            "frost_any_hour": 0.78,
-            "precipitation_ge_1mm": 0.646,
-            "snowfall_positive": 0.58
-          },
-          "available_members": {
-            "frost_any_hour": 50,
-            "precipitation_ge_1mm": 48,
-            "snowfall_positive": 50
-          },
-          "data_quality": {
-            "expected_hours": 24,
-            "calendar_day_hours": 24,
-            "full_calendar_day": true,
-            "fields": {
-              "temperature_2m": {
-                "complete_members": 50,
-                "partial_members": 0,
-                "empty_members": 0,
-                "missing_field_members": 0,
-                "minimum_valid_hours": 24,
-                "maximum_valid_hours": 24,
-                "valid_value_fraction": 1.0
-              },
-              "precipitation": {
-                "complete_members": 48,
-                "partial_members": 2,
-                "empty_members": 0,
-                "missing_field_members": 0,
-                "minimum_valid_hours": 20,
-                "maximum_valid_hours": 24,
-                "valid_value_fraction": 0.995
-              },
-              "snowfall": {
-                "complete_members": 50,
-                "partial_members": 0,
-                "empty_members": 0,
-                "missing_field_members": 0,
-                "minimum_valid_hours": 24,
-                "maximum_valid_hours": 24,
-                "valid_value_fraction": 1.0
-              },
-              "wind_gusts_10m": {
-                "complete_members": 50,
-                "partial_members": 0,
-                "empty_members": 0,
-                "missing_field_members": 0,
-                "minimum_valid_hours": 24,
-                "maximum_valid_hours": 24,
-                "valid_value_fraction": 1.0
-              },
-              "snow_depth": {
-                "complete_members": 50,
-                "partial_members": 0,
-                "empty_members": 0,
-                "missing_field_members": 0,
-                "minimum_valid_hours": 24,
-                "maximum_valid_hours": 24,
-                "valid_value_fraction": 1.0
-              }
-            }
-          },
-          "daily_distributions": {
-            "temperature_2m_min": {
-              "unit": "°C",
-              "available_members": 50,
               "mean": -1.514,
               "min": -5.4,
               "max": 5.0,
@@ -9090,37 +9090,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 48,
-              "mean": 3.646,
+              "available_members": 49,
+              "mean": 3.476,
               "min": 0.0,
-              "max": 19.0,
+              "max": 12.74,
               "p10": 0.0,
-              "p25": 0.585,
-              "p50": 2.83,
-              "p75": 4.875,
-              "p90": 8.442,
-              "missing_members": 2
+              "p25": 0.24,
+              "p50": 2.28,
+              "p75": 5.8,
+              "p90": 9.092,
+              "missing_members": 1
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.812,
-            "1": 0.646,
-            "5": 0.229,
-            "10": 0.062,
+            "0.1": 0.816,
+            "1": 0.592,
+            "5": 0.286,
+            "10": 0.102,
             "20": 0.0
           },
-          "precipitation_threshold_available_members": 48,
+          "precipitation_threshold_available_members": 49,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 48.164,
-            "min": 15.8,
-            "max": 77.0,
-            "p10": 26.32,
-            "p25": 41.45,
-            "p50": 49.35,
-            "p75": 58.125,
-            "p90": 64.46
+            "mean": 45.97,
+            "min": 14.4,
+            "max": 71.3,
+            "p10": 25.2,
+            "p25": 36.175,
+            "p50": 48.25,
+            "p75": 56.0,
+            "p90": 64.24
           },
           "snow_depth_max": {
             "unit": "m",
@@ -9139,12 +9139,12 @@
           "date": "2027-01-11",
           "probabilities": {
             "frost_any_hour": 0.62,
-            "precipitation_ge_1mm": 0.583,
+            "precipitation_ge_1mm": 0.592,
             "snowfall_positive": 0.56
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 48,
+            "precipitation_ge_1mm": 49,
             "snowfall_positive": 50
           },
           "data_quality": {
@@ -9162,13 +9162,13 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 48,
-                "partial_members": 2,
+                "complete_members": 49,
+                "partial_members": 1,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 18,
+                "minimum_valid_hours": 22,
                 "maximum_valid_hours": 24,
-                "valid_value_fraction": 0.993
+                "valid_value_fraction": 0.998
               },
               "snowfall": {
                 "complete_members": 50,
@@ -9228,37 +9228,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 48,
-              "mean": 2.736,
+              "available_members": 49,
+              "mean": 4.995,
               "min": 0.0,
-              "max": 12.02,
+              "max": 26.759999999999998,
               "p10": 0.0,
-              "p25": 0.18,
-              "p50": 1.65,
-              "p75": 4.045,
-              "p90": 6.678,
-              "missing_members": 2
+              "p25": 0.0,
+              "p50": 2.56,
+              "p75": 8.02,
+              "p90": 12.556,
+              "missing_members": 1
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.833,
-            "1": 0.583,
-            "5": 0.188,
-            "10": 0.062,
-            "20": 0.0
+            "0.1": 0.694,
+            "1": 0.592,
+            "5": 0.367,
+            "10": 0.224,
+            "20": 0.041
           },
-          "precipitation_threshold_available_members": 48,
+          "precipitation_threshold_available_members": 49,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 42.676,
-            "min": 13.0,
-            "max": 76.0,
-            "p10": 22.0,
-            "p25": 30.075,
-            "p50": 42.1,
-            "p75": 55.175,
-            "p90": 62.33
+            "mean": 43.146,
+            "min": 14.8,
+            "max": 80.6,
+            "p10": 20.12,
+            "p25": 30.425,
+            "p50": 43.55,
+            "p75": 56.85,
+            "p90": 65.52
           },
           "snow_depth_max": {
             "unit": "m",
@@ -9277,8 +9277,8 @@
           "date": "2027-01-12",
           "probabilities": {
             "frost_any_hour": 0.5,
-            "precipitation_ge_1mm": 0.64,
-            "snowfall_positive": 0.4
+            "precipitation_ge_1mm": 0.66,
+            "snowfall_positive": 0.5
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -9367,36 +9367,36 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 50,
-              "mean": 4.486,
+              "mean": 4.236,
               "min": 0.0,
-              "max": 31.18,
+              "max": 18.64,
               "p10": 0.0,
-              "p25": 0.33,
-              "p50": 2.92,
-              "p75": 6.13,
-              "p90": 10.254,
+              "p25": 0.415,
+              "p50": 2.36,
+              "p75": 5.76,
+              "p90": 13.66,
               "missing_members": 0
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.82,
-            "1": 0.64,
+            "0.1": 0.8,
+            "1": 0.66,
             "5": 0.32,
-            "10": 0.12,
-            "20": 0.04
+            "10": 0.14,
+            "20": 0.0
           },
           "precipitation_threshold_available_members": 50,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 39.99,
-            "min": 15.8,
-            "max": 119.2,
-            "p10": 22.19,
-            "p25": 28.975,
-            "p50": 39.25,
-            "p75": 48.725,
-            "p90": 60.53
+            "mean": 42.228,
+            "min": 12.6,
+            "max": 68.8,
+            "p10": 20.16,
+            "p25": 29.55,
+            "p50": 42.1,
+            "p75": 54.025,
+            "p90": 60.68
           },
           "snow_depth_max": {
             "unit": "m",
@@ -9415,8 +9415,8 @@
           "date": "2027-01-13",
           "probabilities": {
             "frost_any_hour": 0.68,
-            "precipitation_ge_1mm": 0.62,
-            "snowfall_positive": 0.38
+            "precipitation_ge_1mm": 0.46,
+            "snowfall_positive": 0.4
           },
           "available_members": {
             "frost_any_hour": 50,
@@ -9505,36 +9505,36 @@
             "precipitation_sum": {
               "unit": "mm",
               "available_members": 50,
-              "mean": 2.766,
+              "mean": 1.804,
               "min": 0.0,
-              "max": 13.2,
+              "max": 19.42,
               "p10": 0.0,
-              "p25": 0.305,
-              "p50": 1.61,
-              "p75": 4.655,
-              "p90": 6.456,
+              "p25": 0.0,
+              "p50": 0.41,
+              "p75": 2.705,
+              "p90": 3.494,
               "missing_members": 0
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.82,
-            "1": 0.62,
-            "5": 0.22,
-            "10": 0.06,
+            "0.1": 0.6,
+            "1": 0.46,
+            "5": 0.1,
+            "10": 0.02,
             "20": 0.0
           },
           "precipitation_threshold_available_members": 50,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 37.76,
-            "min": 14.0,
-            "max": 70.9,
-            "p10": 22.7,
-            "p25": 28.4,
-            "p50": 36.2,
-            "p75": 47.325,
-            "p90": 55.44
+            "mean": 36.25,
+            "min": 16.9,
+            "max": 83.9,
+            "p10": 20.75,
+            "p25": 25.375,
+            "p50": 32.6,
+            "p75": 43.1,
+            "p90": 53.48
           },
           "snow_depth_max": {
             "unit": "m",
@@ -9553,12 +9553,12 @@
           "date": "2027-01-14",
           "probabilities": {
             "frost_any_hour": 0.68,
-            "precipitation_ge_1mm": 0.34,
-            "snowfall_positive": 0.32
+            "precipitation_ge_1mm": 0.354,
+            "snowfall_positive": 0.4
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 50,
+            "precipitation_ge_1mm": 48,
             "snowfall_positive": 50
           },
           "data_quality": {
@@ -9576,13 +9576,13 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 50,
-                "partial_members": 0,
+                "complete_members": 48,
+                "partial_members": 2,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 24,
+                "minimum_valid_hours": 18,
                 "maximum_valid_hours": 24,
-                "valid_value_fraction": 1.0
+                "valid_value_fraction": 0.992
               },
               "snowfall": {
                 "complete_members": 50,
@@ -9642,37 +9642,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 50,
-              "mean": 2.608,
+              "available_members": 48,
+              "mean": 1.846,
               "min": 0.0,
-              "max": 23.5,
+              "max": 15.24,
               "p10": 0.0,
               "p25": 0.0,
-              "p50": 0.31,
-              "p75": 1.475,
-              "p90": 7.918,
-              "missing_members": 0
+              "p50": 0.57,
+              "p75": 2.17,
+              "p90": 4.89,
+              "missing_members": 2
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": 0.6,
-            "1": 0.34,
-            "5": 0.22,
-            "10": 0.08,
-            "20": 0.02
+            "0.1": 0.583,
+            "1": 0.354,
+            "5": 0.104,
+            "10": 0.062,
+            "20": 0.0
           },
-          "precipitation_threshold_available_members": 50,
+          "precipitation_threshold_available_members": 48,
           "wind_gusts_10m_max": {
             "unit": "km/h",
             "available_members": 50,
-            "mean": 36.7,
-            "min": 15.1,
-            "max": 83.9,
-            "p10": 17.6,
-            "p25": 23.275,
-            "p50": 33.15,
-            "p75": 48.425,
-            "p90": 60.84
+            "mean": 31.618,
+            "min": 13.3,
+            "max": 68.4,
+            "p10": 15.5,
+            "p25": 21.575,
+            "p50": 27.0,
+            "p75": 40.025,
+            "p90": 51.68
           },
           "snow_depth_max": {
             "unit": "m",
@@ -9691,13 +9691,13 @@
           "date": "2027-01-15",
           "probabilities": {
             "frost_any_hour": 0.68,
-            "precipitation_ge_1mm": null,
-            "snowfall_positive": null
+            "precipitation_ge_1mm": 0.327,
+            "snowfall_positive": 0.3
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 0,
-            "snowfall_positive": 0
+            "precipitation_ge_1mm": 49,
+            "snowfall_positive": 50
           },
           "data_quality": {
             "expected_hours": 24,
@@ -9714,31 +9714,31 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 0,
-                "partial_members": 50,
+                "complete_members": 49,
+                "partial_members": 1,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 14,
-                "maximum_valid_hours": 14,
-                "valid_value_fraction": 0.583
+                "minimum_valid_hours": 22,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 0.998
               },
               "snowfall": {
-                "complete_members": 0,
-                "partial_members": 50,
+                "complete_members": 50,
+                "partial_members": 0,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 14,
-                "maximum_valid_hours": 14,
-                "valid_value_fraction": 0.583
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
               },
               "wind_gusts_10m": {
-                "complete_members": 0,
-                "partial_members": 50,
+                "complete_members": 50,
+                "partial_members": 0,
                 "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 14,
-                "maximum_valid_hours": 14,
-                "valid_value_fraction": 0.583
+                "minimum_valid_hours": 24,
+                "maximum_valid_hours": 24,
+                "valid_value_fraction": 1.0
               },
               "snow_depth": {
                 "complete_members": 50,
@@ -9780,37 +9780,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 0,
-              "mean": null,
-              "min": null,
-              "max": null,
-              "p10": null,
-              "p25": null,
-              "p50": null,
-              "p75": null,
-              "p90": null,
-              "missing_members": 50
+              "available_members": 49,
+              "mean": 1.453,
+              "min": 0.0,
+              "max": 17.04,
+              "p10": 0.0,
+              "p25": 0.0,
+              "p50": 0.34,
+              "p75": 1.38,
+              "p90": 4.86,
+              "missing_members": 1
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": null,
-            "1": null,
-            "5": null,
-            "10": null,
-            "20": null
+            "0.1": 0.51,
+            "1": 0.327,
+            "5": 0.082,
+            "10": 0.02,
+            "20": 0.0
           },
-          "precipitation_threshold_available_members": 0,
+          "precipitation_threshold_available_members": 49,
           "wind_gusts_10m_max": {
             "unit": "km/h",
-            "available_members": 0,
-            "mean": null,
-            "min": null,
-            "max": null,
-            "p10": null,
-            "p25": null,
-            "p50": null,
-            "p75": null,
-            "p90": null
+            "available_members": 50,
+            "mean": 30.498,
+            "min": 11.2,
+            "max": 61.2,
+            "p10": 14.33,
+            "p25": 19.5,
+            "p50": 28.95,
+            "p75": 39.125,
+            "p90": 49.84
           },
           "snow_depth_max": {
             "unit": "m",
@@ -9829,13 +9829,13 @@
           "date": "2027-01-16",
           "probabilities": {
             "frost_any_hour": 0.48,
-            "precipitation_ge_1mm": null,
-            "snowfall_positive": null
+            "precipitation_ge_1mm": 0.0,
+            "snowfall_positive": 0.1
           },
           "available_members": {
             "frost_any_hour": 50,
-            "precipitation_ge_1mm": 0,
-            "snowfall_positive": 0
+            "precipitation_ge_1mm": 50,
+            "snowfall_positive": 50
           },
           "data_quality": {
             "expected_hours": 1,
@@ -9852,31 +9852,31 @@
                 "valid_value_fraction": 1.0
               },
               "precipitation": {
-                "complete_members": 0,
+                "complete_members": 50,
                 "partial_members": 0,
-                "empty_members": 50,
+                "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 0,
-                "maximum_valid_hours": 0,
-                "valid_value_fraction": 0.0
+                "minimum_valid_hours": 1,
+                "maximum_valid_hours": 1,
+                "valid_value_fraction": 1.0
               },
               "snowfall": {
-                "complete_members": 0,
+                "complete_members": 50,
                 "partial_members": 0,
-                "empty_members": 50,
+                "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 0,
-                "maximum_valid_hours": 0,
-                "valid_value_fraction": 0.0
+                "minimum_valid_hours": 1,
+                "maximum_valid_hours": 1,
+                "valid_value_fraction": 1.0
               },
               "wind_gusts_10m": {
-                "complete_members": 0,
+                "complete_members": 50,
                 "partial_members": 0,
-                "empty_members": 50,
+                "empty_members": 0,
                 "missing_field_members": 0,
-                "minimum_valid_hours": 0,
-                "maximum_valid_hours": 0,
-                "valid_value_fraction": 0.0
+                "minimum_valid_hours": 1,
+                "maximum_valid_hours": 1,
+                "valid_value_fraction": 1.0
               },
               "snow_depth": {
                 "complete_members": 50,
@@ -9918,37 +9918,37 @@
             },
             "precipitation_sum": {
               "unit": "mm",
-              "available_members": 0,
-              "mean": null,
-              "min": null,
-              "max": null,
-              "p10": null,
-              "p25": null,
-              "p50": null,
-              "p75": null,
-              "p90": null,
-              "missing_members": 50
+              "available_members": 50,
+              "mean": 0.059,
+              "min": 0.0,
+              "max": 0.83,
+              "p10": 0.0,
+              "p25": 0.0,
+              "p50": 0.0,
+              "p75": 0.022,
+              "p90": 0.17,
+              "missing_members": 0
             }
           },
           "precipitation_threshold_probabilities": {
-            "0.1": null,
-            "1": null,
-            "5": null,
-            "10": null,
-            "20": null
+            "0.1": 0.22,
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0,
+            "20": 0.0
           },
-          "precipitation_threshold_available_members": 0,
+          "precipitation_threshold_available_members": 50,
           "wind_gusts_10m_max": {
             "unit": "km/h",
-            "available_members": 0,
-            "mean": null,
-            "min": null,
-            "max": null,
-            "p10": null,
-            "p25": null,
-            "p50": null,
-            "p75": null,
-            "p90": null
+            "available_members": 50,
+            "mean": 23.352,
+            "min": 5.4,
+            "max": 59.0,
+            "p10": 10.06,
+            "p25": 12.2,
+            "p50": 22.1,
+            "p75": 31.3,
+            "p90": 39.64
           },
           "snow_depth_max": {
             "unit": "m",
@@ -15372,15 +15372,15 @@
         "fields": {
           "wind_gusts_10m": {
             "unit": "km/h",
-            "valid_values": 17450,
-            "status": "partial",
-            "complete_members": 0,
-            "partial_members": 50,
+            "valid_values": 18000,
+            "status": "complete",
+            "complete_members": 50,
+            "partial_members": 0,
             "empty_members": 0,
             "missing_field_members": 0,
-            "minimum_valid_hours": 349,
-            "maximum_valid_hours": 349,
-            "valid_value_fraction": 0.969
+            "minimum_valid_hours": 360,
+            "maximum_valid_hours": 360,
+            "valid_value_fraction": 1.0
           },
           "snow_depth": {
             "unit": "m",
@@ -15397,7 +15397,7 @@
         },
         "invalid_arrays": [],
         "unit_errors": [],
-        "negative_precipitation_values_rejected": 42,
+        "negative_precipitation_values_rejected": 57,
         "optional_field_errors": {},
         "control_fields_present": [
           "precipitation",
@@ -15411,7 +15411,7 @@
       "run_metadata": {
         "latest_published_run_utc": "2026-12-31T18:00:00Z",
         "last_run_availability_utc": "2027-01-01T02:53:30Z",
-        "metadata_checked_at_utc": "2027-01-01T10:15:10.830365Z",
+        "metadata_checked_at_utc": "2027-01-01T10:58:55.597868Z",
         "metadata_source_url": "https://api.open-meteo.com/data/ecmwf_ifs025_ensemble/static/meta.json",
         "forecast_run_verification": "unverified",
         "note": "Latest published model run only; NOT verified as the forecast data run.",
