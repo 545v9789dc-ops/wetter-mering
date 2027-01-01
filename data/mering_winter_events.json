@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2027-01-01T14:59:47.446757+00:00",
+  "source_retrieved_at_utc": "2027-01-01T16:33:12.228012+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -24,7 +24,7 @@
       "value": 102.6,
       "start_utc": "2027-01-01T21:00:00+00:00",
       "end_utc": "2027-01-01T22:00:00+00:00",
-      "complete_windows": 112,
+      "complete_windows": 110,
       "date": "2027-01-01",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -39,28 +39,10 @@
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
-      "value": 92.2,
-      "start_utc": "2027-01-01T22:00:00+00:00",
-      "end_utc": "2027-01-01T23:00:00+00:00",
-      "complete_windows": 46,
-      "date": "2027-01-01",
-      "kind": "rolling_wind_gusts_kmh",
-      "window_hours": 1,
-      "screen_threshold": 60,
-      "supporting_models": [
-        "AROME"
-      ],
-      "supporting_model_count": 1,
-      "model_run_utc": "2027-01-01T09:00:00Z",
-      "evidence_type": "rolling_screen",
-      "fallback_metadata": null,
-      "confidence_note": "Internal screening threshold, not official warning criteria"
-    },
-    {
       "value": 99.0,
       "start_utc": "2027-01-01T22:00:00+00:00",
       "end_utc": "2027-01-01T23:00:00+00:00",
-      "complete_windows": 46,
+      "complete_windows": 44,
       "date": "2027-01-01",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -78,7 +60,7 @@
       "value": 82.1,
       "start_utc": "2027-01-01T23:00:00+00:00",
       "end_utc": "2027-01-02T00:00:00+00:00",
-      "complete_windows": 82,
+      "complete_windows": 80,
       "date": "2027-01-02",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -96,7 +78,7 @@
       "value": 86.0,
       "start_utc": "2027-01-01T23:00:00+00:00",
       "end_utc": "2027-01-02T00:00:00+00:00",
-      "complete_windows": 52,
+      "complete_windows": 50,
       "date": "2027-01-02",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -108,6 +90,39 @@
       "model_run_utc": "2027-01-01T06:00:00Z",
       "evidence_type": "rolling_screen",
       "fallback_metadata": null,
+      "confidence_note": "Internal screening threshold, not official warning criteria"
+    },
+    {
+      "value": 90.7,
+      "start_utc": "2027-01-02T00:00:00+00:00",
+      "end_utc": "2027-01-02T01:00:00+00:00",
+      "complete_windows": 47,
+      "date": "2027-01-02",
+      "kind": "rolling_wind_gusts_kmh",
+      "window_hours": 1,
+      "screen_threshold": 60,
+      "supporting_models": [
+        "AROME"
+      ],
+      "supporting_model_count": 1,
+      "model_run_utc": "2027-01-01T12:00:00Z",
+      "evidence_type": "rolling_screen",
+      "fallback_metadata": {
+        "status": "fallback",
+        "recovered_hours": 1,
+        "recovered_indices": [
+          0
+        ],
+        "sources": [
+          {
+            "source_model": "meteofrance_arome_france",
+            "source_run_utc": "2027-01-01T09:00:00Z",
+            "source_age_hours": 7.55,
+            "origin": "previous_json",
+            "recovered_hours": 1
+          }
+        ]
+      },
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
