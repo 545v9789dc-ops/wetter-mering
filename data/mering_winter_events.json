@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2027-01-01T16:33:12.228012+00:00",
+  "source_retrieved_at_utc": "2027-01-01T16:55:32.113363+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -107,22 +107,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2027-01-01T12:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 1,
-        "recovered_indices": [
-          0
-        ],
-        "sources": [
-          {
-            "source_model": "meteofrance_arome_france",
-            "source_run_utc": "2027-01-01T09:00:00Z",
-            "source_age_hours": 7.55,
-            "origin": "previous_json",
-            "recovered_hours": 1
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
