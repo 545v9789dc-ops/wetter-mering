@@ -1,5 +1,5 @@
 {
-  "source_retrieved_at_utc": "2027-01-02T09:47:48.202012+00:00",
+  "source_retrieved_at_utc": "2027-01-02T10:09:04.316803+00:00",
   "note": "Indicative model signals, not official weather warnings; absence of signals does not establish safety",
   "events": [
     {
@@ -77,6 +77,25 @@
       "description": "Daily maximum below 0 C",
       "supporting_models": [
         "UKMO"
+      ],
+      "available_models": [
+        "GFS",
+        "ICON-EU",
+        "IFS",
+        "UKMO"
+      ],
+      "supporting_model_count": 1,
+      "available_model_count": 4,
+      "agreement_fraction": 0.25,
+      "evidence_type": "daily_screen",
+      "confidence_note": "Model agreement is not a calibrated probability"
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "ice_day",
+      "description": "Daily maximum below 0 C",
+      "supporting_models": [
+        "ICON-EU"
       ],
       "available_models": [
         "GFS",
@@ -196,7 +215,7 @@
       "value": 66.2,
       "start_utc": "2027-01-07T14:00:00+00:00",
       "end_utc": "2027-01-07T15:00:00+00:00",
-      "complete_windows": 158,
+      "complete_windows": 157,
       "date": "2027-01-07",
       "kind": "rolling_wind_gusts_kmh",
       "window_hours": 1,
@@ -242,24 +261,7 @@
       "supporting_model_count": 1,
       "model_run_utc": "2027-01-02T00:00:00Z",
       "evidence_type": "rolling_screen",
-      "fallback_metadata": {
-        "status": "fallback",
-        "recovered_hours": 3,
-        "recovered_indices": [
-          0,
-          1,
-          2
-        ],
-        "sources": [
-          {
-            "source_model": "ecmwf_ifs025",
-            "source_run_utc": "2027-01-01T18:00:00Z",
-            "source_age_hours": 15.8,
-            "origin": "previous_json",
-            "recovered_hours": 3
-          }
-        ]
-      },
+      "fallback_metadata": null,
       "confidence_note": "Internal screening threshold, not official warning criteria"
     },
     {
